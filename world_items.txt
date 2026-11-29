@@ -1,0 +1,800 @@
+Land and water|narrow terrace|a thin level of ground cut into a slope
+Land and water|shelf of rock|a ledge of stone jutting from a cliff or trail
+Land and water|gravel wash|a pale bed of loose stones where water has run
+Land and water|wind-cut dune|a sand ridge sharpened by the wind
+Land and water|brown creek|a stream running muddy after rain
+Land and water|gorge river|a thin river showing at the bottom of a cliff
+Land and water|standing marsh|still water held between reeds
+Land and water|line of dead trees|bare trunks marking wet or ruined ground
+Land and water|packed-earth landing|a level of dirt where a climb pauses
+Land and water|switchback|a path that folds back on itself up a hill
+Land and water|mineral-streaked cliff|rock marked pale where water has run
+Land and water|split boulder|a broken stone with a crack wide enough for roots
+Land and water|fallen cedar|a downed trunk lying across a path
+Land and water|pale birch stand|a cluster of white-barked trees
+Land and water|dry-grass meadow|a field gone to seed
+Land and water|snowbank|snow piled higher than the trail posts
+Land and water|black pool|still water lying in deep shade
+Land and water|thorn hedge|a barrier of hooked woody stems
+Land and water|lichen shelf|stone crusted yellow or gray with lichen
+Land and water|valley floor|the low ground a view opens onto
+Land and water|ridgeline|the thin top where slopes meet the sky
+Land and water|saddle|a dip in a ridge you can cross
+Land and water|talus slope|a skirt of broken rock at a cliff's foot
+Land and water|scree field|loose sharp stones that slide underfoot
+Land and water|basalt columns|dark rock standing in joined pillars
+Land and water|sandstone bluff|a warm, layered cliff
+Land and water|limestone pavement|flat stone broken into natural slabs
+Land and water|chalk down|a pale rolling hill
+Land and water|red-earth track|a path stained the color of the soil
+Land and water|black-soil field|dark ground, recently turned
+Land and water|stubble field|cut stalks left after harvest
+Land and water|rice terrace|a flooded step of hillside field
+Land and water|olive terrace|gray-green trees planted on a slope
+Land and water|vineyard row|vines trained along wires
+Land and water|orchard alley|a lane between evenly spaced fruit trees
+Land and water|bamboo thicket|dense green culms close enough to hide a person
+Land and water|canebrake|a stand of tall cane
+Land and water|salt flat|white ground where water has dried
+Land and water|tidal mudflat|dark wet silt uncovered by the tide
+Land and water|shingle beach|a shore of smooth stones
+Land and water|sea cliff|rock dropping straight into water
+Land and water|cove|a small sheltered bite of shore
+Land and water|headland|a point of land pushed into the sea
+Land and water|sea stack|a pillar of rock left standing offshore
+Land and water|dune grass|stiff blades holding a sand hill together
+Land and water|lava field|black cooled rock, ropy or jagged
+Land and water|cinder cone|a hill of loose volcanic gravel
+Land and water|mineral terrace|pale shelves built by hot-spring water
+Land and water|glacier snout|the dirty ice end of a glacier
+Land and water|moraine|a ridge of rock a glacier pushed ahead of it
+Land and water|alpine meadow|short grass and flowers above the trees
+Land and water|tree line|the height where forest gives way to open slope
+Land and water|cloud forest|trees wrapped in constant mist
+Land and water|savanna|grass country with scattered trees
+Land and water|acacia plain|open grass dotted with flat-topped trees
+Land and water|baobab country|dry land marked by huge swollen trunks
+Land and water|steppe|a wide treeless grassland
+Land and water|tundra|low plants over frozen ground
+Land and water|taiga edge|the dark border of a northern conifer forest
+Land and water|fen|soft waterlogged ground with sedges
+Land and water|peat bog|brown spongy ground that holds water
+Land and water|oxbow|a curved pond left when a river moved
+Land and water|floodplain|flat land a river covers when it rises
+Land and water|levee|a raised bank keeping a river in
+Land and water|irrigation ditch|a straight cut of water beside a field
+Land and water|dry wash|a channel that runs only after rain
+Land and water|slot canyon|a rock passage barely wider than a person
+Land and water|box canyon|a canyon with only one way in
+Land and water|hanging valley|a side valley ending high above the main one
+Land and water|waterfall lip|the stone edge water goes over
+Land and water|plunge pool|the basin dug where a fall lands
+Land and water|springhead|the place water first leaves the ground
+Land and water|cattle track|a path worn by hooves
+Land and water|game trail|a narrow path kept open by animals
+Land and water|fence line|posts and wire dividing the land
+Land and water|fallen stone wall|an old boundary, partly down
+Land and water|cairn|a small stack of stones marking a route
+Land and water|mile marker|a post or stone that tells distance
+Land and water|overlook|a stop where the land opens to a view
+Land and water|fire break|a cleared strip meant to stop a wildfire
+Land and water|logged slope|a hillside of stumps and slash
+Land and water|new growth|young trees coming back after a cut or a burn
+Land and water|burn scar|black ground and standing dead trunks
+Land and water|windbreak|a planted line of trees sheltering a field
+Land and water|hedgerow|a living fence of shrubs and small trees
+Land and water|sunken lane|a road worn down between high banks
+Land and water|hollow way|an old track cut deep into the earth
+Land and water|bridle path|a narrow way meant for horses
+Land and water|cart track|two ruts with grass between them
+Land and water|corduroy road|logs laid side by side over wet ground
+Land and water|causeway|a raised road across water or marsh
+Land and water|ford|a shallow place to cross a stream
+Land and water|stepping stones|rocks set for a dry crossing
+Land and water|rope bridge|a light, swaying crossing
+Land and water|log crossing|a trunk laid over a gap
+Land and water|fresh foliage|new leaves, bright and not yet dusty or torn
+Land and water|acacia trees|flat-crowned or feathery trees of dry open country
+Land and water|karst sinkhole|a sudden hole where the limestone has given way
+Land and water|braided river|a wide river split into many shallow channels
+Land and water|escarpment|a long cliff where one level of land breaks to another
+Buildings|tall pale-beige building|a high block the color of pale sand
+Buildings|low stone and timber building|a squat building of rock and wood against a slope
+Buildings|tin-roofed shed|a small outbuilding under a ribbed metal roof
+Buildings|yellow stucco wall|a sun-colored plaster wall, often around a court
+Buildings|timber house on posts|a wooden house raised above flood or mud
+Buildings|cinder-block school|a plain gray school with little ornament
+Buildings|stone courthouse|a heavy public building of cut stone
+Buildings|sagging red barn|a barn whose roof has started to droop
+Buildings|fogged greenhouse|glass gone milky with moisture inside
+Buildings|ruined chapel|a small church open to the weather
+Buildings|station with a stopped clock|a depot whose clock no longer moves
+Buildings|glass shopfront|a shop face of plate glass, lit or dark
+Buildings|brick warehouse|a long brick store with a high loading door
+Buildings|parking garage|a concrete stack of open decks
+Buildings|narrow townhouse|a tall house only one or two windows wide
+Buildings|white church|a pale church, doors ready to be propped open
+Buildings|low motel|a single-story row of rooms off a lot
+Buildings|office tower|a high building that cuts the sun off the street
+Buildings|hotel awning|a canopy over a hotel door
+Buildings|boarded storefront|a shop closed behind plywood
+Buildings|clock tower|a tower whose job is to hold a clock over a square
+Buildings|roadside gas station|a lit canopy and pumps at the edge of a road
+Buildings|timber porch|a wooden platform built out from a house
+Buildings|blue door in a plaster wall|one painted door set in a plain wall
+Buildings|half-raised loading door|a warehouse door stopped partway up
+Buildings|shut iron gate|a metal gate closed across steps or a drive
+Buildings|black iron railing|thin dark metal along steps or a balcony
+Buildings|concrete overhang|a slab stuck out to cover a walk
+Buildings|bell tower|a tower built to hang bells over a town
+Buildings|minaret|a slim tower beside a mosque, balconied near the top
+Buildings|onion dome|a bulb-shaped roof, bright against the sky
+Buildings|clay-tile roof|overlapping curved tiles, usually warm red
+Buildings|thatched roof|a thick roof of straw, reed, or palm
+Buildings|slate roof|a roof of thin gray-blue stone tiles
+Buildings|green copper roof|a metal roof turned green by weather
+Buildings|corrugated iron roof|a wavy metal roof that ticks in the rain
+Buildings|mansard roof|a steep roof with windows in the slope
+Buildings|parapet|a low wall edging a flat roof
+Buildings|widow's walk|a railed platform on a roof, facing the water
+Buildings|dormer|a window projecting from a sloping roof
+Buildings|bay window|a window pushed out from the wall in a box
+Buildings|oriel|an upper window hanging out from the wall
+Buildings|rose window|a round stone-traced window, usually in a church
+Buildings|arrow slit|a tall narrow opening in a defensive wall
+Buildings|cloister|a covered walk around a courtyard
+Buildings|colonnade|a row of columns carrying a roof
+Buildings|portico|a columned porch at a formal entrance
+Buildings|veranda|a roofed open gallery along a house
+Buildings|juliet balcony|a shallow rail at a tall window
+Buildings|courtyard well|a well in the open middle of a building
+Buildings|fountain court|a paved court with water at the center
+Buildings|service yard|the working ground behind a building
+Buildings|gravel yard|an open lot of crushed stone
+Buildings|kitchen-garden wall|a warm wall sheltering herbs and fruit
+Buildings|walled garden|a garden closed in by its own walls
+Buildings|gatehouse|a small building that controls a gate
+Buildings|porter's lodge|a room at an entrance where someone watches arrivals
+Buildings|carriage house|a building made to keep coaches
+Buildings|stable block|a row of horse stalls under one roof
+Buildings|hayloft|the upper floor of a barn, stacked with hay
+Buildings|dovecote|a small tower pierced with holes for doves
+Buildings|icehouse|a thick-walled store built to keep ice
+Buildings|root-cellar door|a low door into cool storage under the ground
+Buildings|storm cellar|a refuge door set into the earth
+Buildings|watchtower|a high lookout of stairs and a view
+Buildings|lighthouse|a tower with a lamp aimed at the sea
+Buildings|pier warehouse|a long store standing beside the water
+Buildings|custom house|a waterfront building where cargo was checked
+Buildings|guildhall|a civic hall built by a trade or a town
+Buildings|market hall|stalls under one high roof
+Buildings|bathhouse|a public building of tubs, steam, and wet stone
+Buildings|teahouse|a small building made for sitting over a drink
+Buildings|roadside inn|a house on a travel road with rooms and a yard
+Buildings|coaching inn|an inn built around a yard for horses
+Buildings|caravanserai|a walled court where travelers and animals stayed
+Buildings|adobe compound|earth-brick rooms around an open yard
+Buildings|rammed-earth wall|a thick wall of packed soil, smooth and heavy
+Buildings|half-timbered house|a timber frame with plaster or brick between
+Buildings|jettied story|an upper floor that overhangs the street
+Buildings|sod house|a low dwelling built of cut turf
+Buildings|log cabin|a house of horizontal logs with notched corners
+Buildings|shotgun house|a narrow house with rooms in one straight line
+Buildings|row house|one house in a joined line, sharing side walls
+Buildings|brownstone stoop|stone steps up to a city house of brown stone
+Buildings|limestone townhouse|a formal city house of pale cut stone
+Buildings|stucco villa|a plastered house with a tile roof and shutters
+Buildings|concrete apartment block|a plain building of repeated windows
+Buildings|walk-up|a building whose stairs are the only way up
+Buildings|fire escape|a metal stair clinging to an outside wall
+Buildings|water tower|a tank raised above the roofs
+Buildings|grain silo|a tall tube for storing grain
+Buildings|windmill|a tower with sails or blades turned by the wind
+Buildings|watermill|a mill where water turns the wheel
+Buildings|lock-keeper's cottage|a small house beside a canal lock
+Buildings|tollhouse|a small building where a road or bridge was paid
+Buildings|cliff dwelling|rooms set back into a rock face
+Buildings|pueblo|adobe rooms stacked in terraces
+Buildings|stilt house|a house raised on posts above water or flood ground
+Buildings|longhouse|one long roof over a row of family bays
+Buildings|roundhouse|a circular dwelling with a fire at the center
+Buildings|yurt|a round felt tent with a ring at the crown
+Buildings|trullo|a whitewashed cone of dry-laid stone
+Buildings|broch|a hollow stone tower with rooms inside the wall
+Buildings|stepwell|stairs going down to water on several sides
+Buildings|shophouse|a narrow building, trade below and living above
+Buildings|pagoda|a tower of stacked eaves
+Buildings|stupa|a solid dome built as a shrine
+Buildings|torii|a gate of two posts and a double top on a shrine path
+Buildings|temple gate|a roofed gate at the entrance to sacred ground
+Buildings|river ghats|wide steps leading down into a river
+Buildings|houseboat|a boat built to be lived on, tied along a bank
+Buildings|old burgundy bridge|a dark wine-red span, the color aged into paint or stone
+Streets, bridges, and walls|stone arch bridge|a curved span of fitted stone
+Streets, bridges, and walls|covered bridge|a wooden span with a roof and sides
+Streets, bridges, and walls|suspension footbridge|a narrow bridge hung from cables
+Streets, bridges, and walls|railway viaduct|a long row of arches carrying a track
+Streets, bridges, and walls|canal lock|a stone chamber that raises or lowers boats
+Streets, bridges, and walls|stone quay|a paved edge where boats tie up
+Streets, bridges, and walls|timber wharf|a wooden platform standing over the water
+Streets, bridges, and walls|wooden pier|a walk of planks out into the sea or a lake
+Streets, bridges, and walls|stone jetty|a solid finger of masonry into the water
+Streets, bridges, and walls|breakwater|a wall built to take the force of waves
+Streets, bridges, and walls|sea wall|a barrier between a town and the tide
+Streets, bridges, and walls|embankment|a raised bank carrying a road or holding a river
+Streets, bridges, and walls|retaining wall|a wall holding a hillside back from a road
+Streets, bridges, and walls|city wall|a defensive circuit around a town
+Streets, bridges, and walls|rampart|the walkable top of a defensive wall
+Streets, bridges, and walls|postern|a small side gate, easy to miss
+Streets, bridges, and walls|barbican|an outer gate defending the main gate
+Streets, bridges, and walls|drawbridge|a bridge that can be lifted at a gate
+Streets, bridges, and walls|moat|a water ditch around a wall
+Streets, bridges, and walls|cobbled square|an open place paved with rounded stones
+Streets, bridges, and walls|wet cobbles|street stones dark and shining after rain
+Streets, bridges, and walls|market square|an open space sized for stalls
+Streets, bridges, and walls|arcaded street|a walk with arches along the shop side
+Streets, bridges, and walls|narrow alley|a passage barely wide enough for two
+Streets, bridges, and walls|blind alley|a passage that ends at a wall
+Streets, bridges, and walls|service alley|the back lane where bins and doors face
+Streets, bridges, and walls|loading alley|a tight lane between trucks and doors
+Streets, bridges, and walls|high street|the main shopping street of a town
+Streets, bridges, and walls|back street|a quieter street behind the main one
+Streets, bridges, and walls|shuttered row|a line of shops with their fronts closed
+Streets, bridges, and walls|awning street|a sidewalk under a run of shop canopies
+Streets, bridges, and walls|neon strip|a road lined with bright signs
+Streets, bridges, and walls|underpass|a passage beneath a road or rail line
+Streets, bridges, and walls|highway overpass|a bridge carrying fast traffic overhead
+Streets, bridges, and walls|pedestrian bridge|a span meant only for people on foot
+Streets, bridges, and walls|rail platform|the raised edge where passengers wait
+Streets, bridges, and walls|station canopy|a roof over the tracks and platforms
+Streets, bridges, and walls|ferry slip|the ramp where a ferry meets the shore
+Streets, bridges, and walls|dry dock|a basin that can be emptied around a ship
+Streets, bridges, and walls|towpath|the path beside a canal where boats were pulled
+Streets, bridges, and walls|weir|a low dam where a river spills in a sheet
+Streets, bridges, and walls|mill race|the fast channel that feeds a waterwheel
+Streets, bridges, and walls|kissing gate|a swinging gate you pass through one at a time
+Streets, bridges, and walls|stile|steps or bars for climbing a fence
+Streets, bridges, and walls|cattle grid|bars in the road that hooves will not cross
+Streets, bridges, and walls|ha-ha|a hidden ditch that keeps animals out without a fence in the view
+Streets, bridges, and walls|palisade|a fence of upright sharpened logs
+Streets, bridges, and walls|stockade|a defensive wall of close-set posts
+Streets, bridges, and walls|picket fence|a row of pointed upright boards
+Streets, bridges, and walls|iron fence|vertical bars with spear tops
+Streets, bridges, and walls|chain-link fence|a diamond mesh of wire, often with weeds in it
+Streets, bridges, and walls|whitewashed wall|a wall brushed with lime until it looks chalky
+Streets, bridges, and walls|mud-brick wall|a wall of unfired earth blocks
+Streets, bridges, and walls|garden wall|a low masonry wall around a private plot
+Streets, bridges, and walls|worn threshold|the stone at a door hollowed by feet
+Streets, bridges, and walls|hollowed step|a stair tread cupped in the middle
+Streets, bridges, and walls|exterior stair|steps climbing the outside of a building
+Streets, bridges, and walls|spiral stair|steps winding around a central post
+Streets, bridges, and walls|fire stair|a plain concrete stair for escape
+Streets, bridges, and walls|boardwalk|a path of planks over sand or marsh
+Streets, bridges, and walls|duckboards|loose planks laid over mud
+Streets, bridges, and walls|catwalk|a narrow elevated walk, often of metal
+Streets, bridges, and walls|gantry|a frame spanning a road, track, or stage
+Streets, bridges, and walls|gravel court|an open rectangle of crushed stone
+Streets, bridges, and walls|raked gravel|gravel drawn into lines, as in a dry garden
+Streets, bridges, and walls|brick path|a walk paved with bricks on edge or flat
+Streets, bridges, and walls|cinder path|a dark gritty path of coal ash
+Streets, bridges, and walls|flagstone walk|large flat stones laid as a path
+Streets, bridges, and walls|moss between pavers|green in the joints of a stone path
+Streets, bridges, and walls|setts|rectangular paving blocks, harder than cobbles
+Streets, bridges, and walls|cobble gutter|a stone channel at the edge of a street
+Streets, bridges, and walls|tram track|rails set into the street
+Streets, bridges, and walls|overhead wire|the line a tram or trolley draws power from
+Streets, bridges, and walls|lamppost|a post holding one street light
+Streets, bridges, and walls|gas lamp|an open-flame or mantle lamp on a post
+Streets, bridges, and walls|street sign|a blade or plate naming the road
+Streets, bridges, and walls|house-number plate|a small plate with the building's number
+Streets, bridges, and walls|milestone|a stone carved with a distance
+Streets, bridges, and walls|boundary stone|a marker set where one land meets another
+Streets, bridges, and walls|wayside shrine|a small sacred niche or box beside a road
+Streets, bridges, and walls|inn sign|a painted board hung out to name a lodging
+Streets, bridges, and walls|hanging shop sign|a sign stuck out over the walk
+Streets, bridges, and walls|barber pole|a spiraled red-and-white post
+Streets, bridges, and walls|painted wall sign|an advertisement brushed straight onto brick
+Streets, bridges, and walls|bridge parapet|the low wall you lean on from a bridge
+Streets, bridges, and walls|bridge pier|the leg of masonry a span stands on
+Streets, bridges, and walls|cutwater|the pointed toe of a bridge pier, facing the current
+Streets, bridges, and walls|toll gate|a bar where passage is paid
+Streets, bridges, and walls|boom barrier|a striped arm that rises and falls
+Streets, bridges, and walls|turnstile|a gate that lets one person through at a time
+Streets, bridges, and walls|ticket window|a small glazed opening for fares
+Streets, bridges, and walls|departure board|a board of times, letters, or flaps
+Streets, bridges, and walls|platform bench|a hard seat facing the tracks
+Streets, bridges, and walls|level crossing|where a road crosses rails at grade
+Streets, bridges, and walls|goods shed|a trackside building for freight
+Streets, bridges, and walls|cattle pen|railed yards for holding stock
+Streets, bridges, and walls|village green|the open grass at the middle of a village
+Streets, bridges, and walls|churchyard|the walled ground around a church
+Streets, bridges, and walls|lychgate|a roofed gate at a churchyard entrance
+Streets, bridges, and walls|war memorial|a stone or cross listing the dead
+Streets, bridges, and walls|bandstand|a raised roofed platform in a park
+Streets, bridges, and walls|promenade|a wide walk made for strolling by the water
+Streets, bridges, and walls|esplanade|a level public walk above a shore
+Streets, bridges, and walls|pier deck|the planked top of a pier, open to weather
+Rooms|great hall|a long high room with a hearth and a table
+Rooms|solar|a private upper room, brighter than the hall
+Rooms|buttery|a service room for drink, between hall and kitchen
+Rooms|stillroom|a cool room for cordials, herbs, and stores
+Rooms|scullery|a wet room for washing pots, off the kitchen
+Rooms|keeping room|the one warm room where a household actually lives
+Rooms|drawing room|a formal room for receiving people
+Rooms|parlor|a modest sitting room at the front of a house
+Rooms|sitting room|an everyday room of chairs and a hearth
+Rooms|long gallery|an upper passage wide enough to walk and hang pictures
+Rooms|library|a room lined with shelves
+Rooms|scriptorium|a room set up for copying books
+Rooms|map room|a room whose walls or tables are covered in maps
+Rooms|council chamber|a room arranged for a meeting that decides
+Rooms|antechamber|a waiting room before a more important one
+Rooms|throne room|a ceremonial room aimed at one seat
+Rooms|bedchamber|a private sleeping room
+Rooms|dressing room|a small room off a bedroom for clothes
+Rooms|nursery|a room for children, often at the top of a house
+Rooms|schoolroom|a room with a table, a map, and hard chairs
+Rooms|dormitory|a long room of many beds
+Rooms|monk's cell|a small bare sleeping room
+Rooms|refectory|a dining hall, usually with long tables
+Rooms|chapter house|the meeting room of a monastery or cathedral
+Rooms|nave|the main body of a church, where people stand or sit
+Rooms|side chapel|a smaller worship space off the main one
+Rooms|crypt|a vaulted room under a church
+Rooms|undercroft|a cellar-like room under a hall or church
+Rooms|wine cellar|a cool underground room of racks and bottles
+Rooms|attic|the space under the roof, often unfinished
+Rooms|garret|a cramped room in the roof, lived in
+Rooms|loft|an open upper floor, sometimes one big room
+Rooms|corridor|a passage connecting rooms
+Rooms|stair hall|the room a staircase occupies
+Rooms|vestibule|a small room between the outer door and the house
+Rooms|mudroom|a room at the door for boots and wet coats
+Rooms|sunroom|a room of windows, built for light
+Rooms|conservatory|a glass room for plants attached to a house
+Rooms|orangery|a tall-windowed building for citrus trees in winter
+Rooms|ballroom|a large clear floor made for dancing
+Rooms|banquet hall|a room dominated by a long table
+Rooms|counting house|an office of ledgers and a desk
+Rooms|shop floor|the public room where goods are shown
+Rooms|stock room|the room behind the shop where goods are kept
+Rooms|back room|an unofficial room behind the public one
+Rooms|waiting room|a room of hard seats and a clock
+Rooms|ward|a long hospital room of beds
+Rooms|bath chamber|a room built around a tub or a pool
+Rooms|laundry|a room of tubs, steam, and lines
+Rooms|drying yard|an outdoor court for hanging wash
+Rooms|wellhouse|a small roof over a well
+Rooms|guardroom|a bare room where guards wait
+Rooms|armory|a room of weapon racks
+Rooms|tack room|a room of saddles, bridles, and their smell
+Rooms|feed room|a bin room beside a stable
+Rooms|dairy|a cool clean room for milk and cream
+Rooms|cheese room|a room of shelves and turning cheeses
+Rooms|smokehouse|a tight shed where meat hangs in smoke
+Rooms|brewhouse|a working room of vats and heat
+Rooms|bakehouse|a room or shed built around an oven
+Rooms|kiln shed|a shelter over a furnace for pots or brick
+Rooms|gate passage|a tunnel through a building at the gate
+Rooms|pantry closet|a small food closet off the kitchen
+Rooms|linen room|a room of shelves for sheets and cloth
+Rooms|cloakroom|a place of hooks just inside the door
+Rooms|box room|a tiny room used for storage
+Rooms|priest hole|a hidden space built into a wall or chimney
+Rooms|secret passage|a concealed walk between rooms
+Rooms|gallery landing|the open floor at the top of a stair
+Rooms|mezzanine|a partial floor overlooking the room below
+Rooms|undercroft shop|a shop set in a vault under a larger building
+Rooms|arcade|a covered public walk lined with openings
+Rooms|souk alley|a covered market lane, narrow and hung with goods
+Rooms|courtyard room|a room that opens straight onto a court
+Rooms|paper-screen room|a room divided by sliding paper panels
+Rooms|tatami room|a room floored with woven straw mats
+Rooms|hearth room|a room organized around an open fire
+Rooms|inglenook|a recessed seat built into a large chimney
+Doors, windows, and shutters|plank door|a door of vertical boards
+Doors, windows, and shutters|paneled door|a door divided into framed rectangles
+Doors, windows, and shutters|arched door|a door whose top is a curve
+Doors, windows, and shutters|double doors|a pair of doors meeting in the middle
+Doors, windows, and shutters|dutch door|a door split so the top can open alone
+Doors, windows, and shutters|stable door|a half-door, top and bottom separate
+Doors, windows, and shutters|sliding barn door|a heavy door that rolls on a track
+Doors, windows, and shutters|pocket door|a door that slides into the wall
+Doors, windows, and shutters|screen door|a light framed mesh in front of the real door
+Doors, windows, and shutters|storm door|an outer door against weather
+Doors, windows, and shutters|fire door|a heavy door meant to hold back smoke
+Doors, windows, and shutters|studded door|a door set with iron nails in a pattern
+Doors, windows, and shutters|iron-bound door|a wooden door strapped with metal
+Doors, windows, and shutters|door ajar|a door left a little open
+Doors, windows, and shutters|door propped with a stone|a door held open by a rock
+Doors, windows, and shutters|ring knocker|a metal ring hung on a door to strike it
+Doors, windows, and shutters|lion knocker|a cast head holding a ring
+Doors, windows, and shutters|thumb latch|a lift-latch worked by the thumb
+Doors, windows, and shutters|strap hinge|a long iron hinge running across a door
+Doors, windows, and shutters|barred door|a door that can be locked with a beam
+Doors, windows, and shutters|peephole|a small lens or hole at eye height
+Doors, windows, and shutters|mail slot|a hinged flap for letters
+Doors, windows, and shutters|fanlight|a semicircular window over a door
+Doors, windows, and shutters|transom|a small window above a door
+Doors, windows, and shutters|french doors|glazed doors that open like a pair
+Doors, windows, and shutters|casement|a window hinged at the side to swing out
+Doors, windows, and shutters|sash window|a window that slides up and down
+Doors, windows, and shutters|leaded window|small panes held in strips of lead
+Doors, windows, and shutters|stained glass|colored glass set in a picture or pattern
+Doors, windows, and shutters|bullseye glass|an old round pane with a thick center
+Doors, windows, and shutters|wavy old glass|panes that ripple what you see through them
+Doors, windows, and shutters|cracked pane|a window glass split but still in the frame
+Doors, windows, and shutters|boarded window|a window closed with planks
+Doors, windows, and shutters|barred window|a window crossed by iron
+Doors, windows, and shutters|jalousie|a window of horizontal glass slats
+Doors, windows, and shutters|lattice window|a window screened by a wooden grid
+Doors, windows, and shutters|paper screen|a light sliding panel of paper on a wood grid
+Doors, windows, and shutters|shoji|a translucent paper screen that slides
+Doors, windows, and shutters|window seat|a bench built into a deep window
+Doors, windows, and shutters|deep windowsill|a sill wide enough to set things on
+Doors, windows, and shutters|curtainless window|glass with nothing softening it
+Doors, windows, and shutters|shutter propped wide|a shutter swung fully open and held
+Doors, windows, and shutters|louvered shutter|a shutter of angled slats
+Doors, windows, and shutters|board shutter|a solid wood shutter
+Doors, windows, and shutters|iron grille|a fixed grid over a window or door
+Doors, windows, and shutters|window box|a planter hung under a window
+Doors, windows, and shutters|flower box|a box of blooms on a sill or rail
+Doors, windows, and shutters|broken sash cord|a window that will not stay up
+Doors, windows, and shutters|painted blue shutters|shutters whose color is the brightest thing on the wall
+Doors, windows, and shutters|door with a cracked glass pane|a door you can almost see through
+Doors, windows, and shutters|revolving door|a door of turning leaves in a drum
+Doors, windows, and shutters|bead curtain|a doorway closed only by hanging strands
+Doors, windows, and shutters|noren|a short split curtain in a shop doorway
+Doors, windows, and shutters|saloon doors|waist-high doors that swing both ways
+Doors, windows, and shutters|trapdoor|a door set flat in the floor
+Doors, windows, and shutters|hatch|a small door in a wall, floor, or ceiling
+Doors, windows, and shutters|serving hatch|a small opening between kitchen and hall
+Doors, windows, and shutters|cat flap|a tiny swinging door at the bottom
+Doors, windows, and shutters|doorstop|a wedge or weight that holds a door open
+Doors, windows, and shutters|door chain|a short chain that lets a door open only a crack
+Doors, windows, and shutters|spy window|a small sliding panel in a door
+Doors, windows, and shutters|oculus|a round window, or a round opening in a dome
+Doors, windows, and shutters|clerestory|a high row of windows above the main roof line
+Doors, windows, and shutters|skylight|a window set into the roof
+Doors, windows, and shutters|dormer shutter|a small shutter on a roof window
+Doors, windows, and shutters|cellar hatch|a paired door lying over outside steps
+Doors, windows, and shutters|coal chute|a small angled door for fuel
+Doors, windows, and shutters|night latch|a lock you can open from inside without a key
+Doors, windows, and shutters|deadbolt|a bolt thrown by a key, separate from the latch
+Doors, windows, and shutters|knocker plate|the metal plate a knocker strikes
+Doors, windows, and shutters|kickplate|a metal sheet protecting the bottom of a door
+Doors, windows, and shutters|weatherstrip|the seal along a door's edge
+Doors, windows, and shutters|draft curtain|a heavy curtain hung to stop a draft at a door
+Furniture and storage|long wooden table|a table of plain boards, longer than it is wide
+Furniture and storage|refectory table|a heavy dining table meant for many people on benches
+Furniture and storage|trestle table|a top laid across movable supports
+Furniture and storage|gateleg table|a table with hinged flaps held by swinging legs
+Furniture and storage|drop-leaf table|a table whose sides fold down
+Furniture and storage|kitchen table|the scarred everyday table where work and meals share space
+Furniture and storage|worktable|a table cut, stained, and burned by use
+Furniture and storage|banquet table|a table dressed for a formal meal
+Furniture and storage|low tea table|a short table set between chairs
+Furniture and storage|stone-topped table|a table with a slab of stone for a top
+Furniture and storage|cafe table|a small round table, often metal
+Furniture and storage|school desk|a desk with a hinged top or an ink groove
+Furniture and storage|writing desk|a desk with a slope or a leather top for paper
+Furniture and storage|rolltop desk|a desk whose cover rolls down over the pigeonholes
+Furniture and storage|partners' desk|a large desk with a kneehole on each side
+Furniture and storage|lectern|a slanted stand for a book or a speech
+Furniture and storage|shop counter|the long surface between seller and customer
+Furniture and storage|bar top|a high counter worn smooth by elbows
+Furniture and storage|butcher block|a thick wooden slab for cutting
+Furniture and storage|sideboard|a low cupboard for dishes against a wall
+Furniture and storage|dresser|a chest of drawers, sometimes with a mirror
+Furniture and storage|chest of drawers|a stack of drawers for clothes
+Furniture and storage|wardrobe|a tall cupboard you hang clothes in
+Furniture and storage|armoire|a large cupboard, often carved, for clothes or linen
+Furniture and storage|linen closet|a closet of shelves for sheets and towels
+Furniture and storage|broom closet|a narrow closet for a broom and a bucket
+Furniture and storage|coat closet|a closet of hooks just inside the door
+Furniture and storage|walk-in closet|a closet big enough to step into
+Furniture and storage|cedar closet|a closet lined with aromatic wood against moths
+Furniture and storage|pantry cupboard|a cupboard for food, jars, and tins
+Furniture and storage|glass-front cabinet|a cupboard you can see the dishes through
+Furniture and storage|corner cabinet|a cupboard built to fill an angle of a room
+Furniture and storage|bookcase|a set of open shelves for books
+Furniture and storage|open shelf|a board on brackets, holding whatever is used daily
+Furniture and storage|mantel|the shelf over a fireplace
+Furniture and storage|hearth|the floor of a fireplace, where the fire sits
+Furniture and storage|settle|a wooden bench with a high back
+Furniture and storage|hall bench|a bench set against the wall of an entry
+Furniture and storage|pew|a backed bench in a church
+Furniture and storage|three-legged stool|a stool that stands steady on an uneven floor
+Furniture and storage|armchair|a chair with rests for the arms
+Furniture and storage|wing chair|a high-backed chair with sides that block a draft
+Furniture and storage|rocking chair|a chair set on curved runners
+Furniture and storage|camp stool|a folding stool of canvas and wood or metal
+Furniture and storage|cot|a narrow, plain bed
+Furniture and storage|four-poster|a bed with a post at each corner
+Furniture and storage|pallet|a thin mattress or a pile of bedding on the floor
+Furniture and storage|canopy bed|a bed with a roof of cloth or wood
+Furniture and storage|trundle bed|a low bed that rolls out from under another
+Furniture and storage|cradle|a small bed that rocks, for an infant
+Furniture and storage|blanket chest|a lidded box at the foot of a bed
+Furniture and storage|sea chest|a brass-bound box made to travel
+Furniture and storage|strongbox|a locked chest for money or papers
+Furniture and storage|washstand|a small table for a basin and a jug
+Furniture and storage|ewer and basin|a pitcher and a bowl for washing
+Furniture and storage|pier glass|a tall mirror set between windows
+Furniture and storage|folding screen|a hinged panel that divides a room
+Furniture and storage|hearth rug|a small rug in front of the fire
+Furniture and storage|bed hangings|curtains around a bed
+Furniture and storage|oil lamp|a lamp with a wick and a glass chimney
+Furniture and storage|hanging lantern|a lamp hung from a hook, beam, or porch
+Furniture and storage|candelabrum|a branched holder for several candles
+Furniture and storage|wall sconce|a candle or lamp fixed to a wall
+Furniture and storage|chandelier|a hanging frame of many lights
+Furniture and storage|iron stove|a closed metal fire for heat or cooking
+Furniture and storage|kitchen range|a stove with an oven and a flat top
+Furniture and storage|cauldron hook|a hook in the chimney for hanging a pot
+Furniture and storage|washtub|a wide tub for laundry
+Furniture and storage|drying rack|a frame for wet clothes or dishes
+Furniture and storage|hatstand|a stand of hooks for hats and coats
+Furniture and storage|umbrella stand|a pot or rack by the door for wet umbrellas
+Furniture and storage|boot rack|a low rack that keeps shoes off the floor
+Furniture and storage|woodbox|a box beside the stove for split logs
+Furniture and storage|coal scuttle|a hod for carrying coal
+Furniture and storage|kindling basket|a basket of small sticks for starting a fire
+Furniture and storage|grandfather clock|a tall clock standing on the floor
+Furniture and storage|mantel clock|a clock sized to sit on a shelf
+Furniture and storage|wall clock|a round or square clock hung on a wall
+Furniture and storage|inkwell|a pot of ink set in a desk
+Furniture and storage|blotter|a pad that soaks extra ink
+Furniture and storage|ledger|a large ruled book for accounts
+Furniture and storage|typewriter|a machine with round keys on a desk
+Furniture and storage|radio cabinet|a wooden box with a dial and a cloth speaker
+Furniture and storage|ice chest|an insulated box cooled by a block of ice
+Furniture and storage|pie safe|a cupboard with pierced tin panels
+Furniture and storage|plate rack|a rack that holds plates on edge
+Furniture and storage|pot rail|a bar of hooks over a stove
+Furniture and storage|peg rail|a board of wooden pegs for hanging things
+Furniture and storage|coat peg|a single peg with a coat on it
+Furniture and storage|nightstand|a small table beside a bed
+Furniture and storage|vanity|a table with a mirror for dressing
+Furniture and storage|piano|a large keyboard instrument against a wall
+Furniture and storage|piano bench|the seat that belongs in front of a piano
+Furniture and storage|music stand|a light rack for sheet music
+Furniture and storage|map table|a wide table kept clear for maps
+Furniture and storage|drafting table|a tilted table for drawing
+Furniture and storage|card table|a small square table, often folded away
+Furniture and storage|rush-seat chair|a chair with a woven rush bottom
+Furniture and storage|Windsor chair|a spindle-back wooden chair
+Furniture and storage|storage bench|a bench whose seat lifts to show a box
+Furniture and storage|window bench|a bench fitted under a window
+Furniture and storage|toy chest|a low chest for toys
+Furniture and storage|hope chest|a chest for linen saved ahead of a household
+Furniture and storage|press bed|a bed that folds up into a cupboard
+Furniture and storage|cupboard bed|a bed built inside a closed wooden box
+Furniture and storage|alcove bed|a bed set into a recess in the wall
+Furniture and storage|hammock|a cloth bed slung between two points
+Furniture and storage|futon|a thick pad that serves as both mattress and seat
+Furniture and storage|low dining table|a table you sit at on the floor
+Furniture and storage|floor cushion|a flat cushion used instead of a chair
+Furniture and storage|room divider shelf|a shelf unit that splits one room into two
+Furniture and storage|filing cabinet|a metal stack of deep drawers
+Furniture and storage|safe|a heavy locked box, sometimes built into a wall
+Furniture and storage|gun rack|a rack that holds long arms on a wall
+Furniture and storage|quilt rack|a frame for airing a quilt
+Furniture and storage|towel rail|a bar for a towel, by a basin or a bath
+Trees and foliage|silver birch|a tree with white bark that peels in strips
+Trees and foliage|aspen|a pale-trunked tree whose round leaves tremble
+Trees and foliage|lombardy poplar|a very narrow column of a tree
+Trees and foliage|beech|smooth gray bark and a dense shade
+Trees and foliage|hornbeam|a tree with a fluted, muscle-like trunk
+Trees and foliage|elm|a vase-shaped crown of toothed leaves
+Trees and foliage|maple|a tree of lobed leaves and winged seeds
+Trees and foliage|linden|heart-shaped leaves and small fragrant flowers
+Trees and foliage|plane tree|mottled bark that flakes in patches
+Trees and foliage|horse chestnut|large leaves and upright cones of flower
+Trees and foliage|rowan|feather-like leaves and clusters of red berries
+Trees and foliage|holly|glossy evergreen leaves with spines
+Trees and foliage|yew|a dark, dense tree with red fleshy fruit
+Trees and foliage|juniper|an aromatic shrub or tree with berry-like cones
+Trees and foliage|scots pine|a pine with orange bark high on the trunk
+Trees and foliage|spruce|sharp needles and cones that hang
+Trees and foliage|fir|softer flat needles and cones that stand up
+Trees and foliage|larch|soft needle tufts that yellow and fall
+Trees and foliage|cedar|a fragrant conifer with stringy bark or a wide dark crown
+Trees and foliage|redwood|an immense trunk with deep furrows in the bark
+Trees and foliage|Italian cypress|a narrow dark-green column
+Trees and foliage|bald cypress|feathery foliage and woody knees in swamp water
+Trees and foliage|eucalyptus|peeling bark, sickle-shaped leaves, and a sharp scent
+Trees and foliage|olive tree|silver-green leaves on a twisted trunk
+Trees and foliage|fig tree|broad lobed leaves and smooth pale bark
+Trees and foliage|date palm|feather-shaped fronds and hanging clusters of fruit
+Trees and foliage|coconut palm|a curved trunk topped with large fronds
+Trees and foliage|fan palm|a crown of round, pleated leaves
+Trees and foliage|magnolia|large glossy leaves and big flowers
+Trees and foliage|cherry tree|fine branches and a short season of blossom
+Trees and foliage|apple tree|a low, often crooked orchard tree
+Trees and foliage|citrus tree|glossy evergreen leaves and fragrant flowers
+Trees and foliage|pomegranate|a small tree of shiny leaves and red fruit
+Trees and foliage|almond tree|pale blossom on wood that is still bare
+Trees and foliage|mulberry|broad leaves and fruit that stains
+Trees and foliage|black locust|feather-like leaves and hanging pods
+Trees and foliage|mesquite|a thorny dry-country tree with fine leaves
+Trees and foliage|joshua tree|twisted arms tipped with spiky leaf rosettes
+Trees and foliage|baobab|a swollen trunk and a sparse crown
+Trees and foliage|banyan|a wide crown held up by roots from the branches
+Trees and foliage|strangler fig|roots wrapped down around a host trunk
+Trees and foliage|kapok|a huge tropical tree with buttress roots
+Trees and foliage|teak|large leaves on a tall, straight trunk
+Trees and foliage|rubber tree|glossy leaves, often in plantation rows
+Trees and foliage|mangrove|a tidal tree standing on prop roots
+Trees and foliage|ginkgo|a tree of fan-shaped leaves
+Trees and foliage|monkey puzzle|sharp, geometric branches
+Trees and foliage|jacaranda|ferny leaves and a cloud of purple bloom
+Trees and foliage|laburnum|hanging chains of yellow flowers
+Trees and foliage|redbud|pink flowers close to the bare branches
+Trees and foliage|dogwood|a small tree of white or pink flower bracts
+Trees and foliage|hawthorn|a thorny small tree with white spring bloom
+Trees and foliage|blackthorn|dark twigs and early white flowers
+Trees and foliage|pollarded tree|a trunk cut back to a knob that throws new shoots
+Trees and foliage|coppiced stool|many stems rising from one cut stump
+Trees and foliage|espalier|a fruit tree trained flat against a wall
+Trees and foliage|pleached trees|branches woven together into a hedge on trunks
+Trees and foliage|topiary|a shrub clipped into a deliberate shape
+Trees and foliage|tree avenue|a double row of trees over a road
+Trees and foliage|street tree|a tree planted in a grate in the pavement
+Trees and foliage|Spanish moss|gray strands hanging from branches, not a true moss
+Trees and foliage|ivy|a climber with lobed evergreen leaves
+Trees and foliage|wisteria|a woody vine with hanging racemes of flowers
+Trees and foliage|grapevine|a woody vine with lobed leaves
+Trees and foliage|bougainvillea|a vine whose color is papery bracts, not petals
+Trees and foliage|jasmine|a fine-leaved vine with a strong scent
+Trees and foliage|honeysuckle|a twining vine with tubular flowers
+Trees and foliage|clematis|a climber with large open flowers
+Trees and foliage|rose bush|thorny canes and compound leaves
+Trees and foliage|lavender|gray-green spikes of flower
+Trees and foliage|rosemary|a woody herb of narrow aromatic leaves
+Trees and foliage|garden sage|soft gray-green leaves on a low shrub
+Trees and foliage|boxwood|a small-leaved shrub that holds a clipped edge
+Trees and foliage|yew hedge|a dark living wall of clipped yew
+Trees and foliage|laurel|glossy aromatic evergreen leaves
+Trees and foliage|rhododendron|large evergreen leaves and trusses of flowers
+Trees and foliage|hydrangea|big leaves and round heads of bloom
+Trees and foliage|lilac|heart-shaped leaves and cones of fragrant flowers
+Trees and foliage|forsythia|yellow flowers that open before the leaves
+Trees and foliage|gorse|a spiny shrub covered in yellow bloom
+Trees and foliage|heather|a low shrub of moors, pink or purple
+Trees and foliage|bracken|a tall fern that browns after frost
+Trees and foliage|fern|a plant of fronds that unroll from a coil
+Trees and foliage|moss|a soft green carpet on stone, bark, or damp soil
+Trees and foliage|lichen|a crust, leaf, or tuft on bark and rock
+Trees and foliage|reed bed|a stand of vertical stems in shallow water
+Trees and foliage|cattails|brown cylindrical heads among blade-like leaves
+Trees and foliage|sedge|a grasslike plant of wet ground
+Trees and foliage|rush|round green stems rising from wet ground
+Trees and foliage|papyrus|tall stems topped with a burst of fine threads
+Trees and foliage|lotus|round leaves held above the water
+Trees and foliage|water lily|flat round leaves floating on still water
+Trees and foliage|duckweed|a green skin of tiny leaves on a pond
+Trees and foliage|banana plant|huge soft leaves from a trunk of leaf bases
+Trees and foliage|taro|enormous heart-shaped leaves
+Trees and foliage|agave|a blue-green rosette of thick pointed leaves
+Trees and foliage|aloe|fleshy spotted leaves in a rosette
+Trees and foliage|saguaro|a columnar cactus that later grows arms
+Trees and foliage|ocotillo|whip-thin stems that leaf out after rain
+Trees and foliage|clump of bamboo|a tight stand of jointed green culms
+Trees and foliage|new leaf|a leaf still pale, soft, or reddish
+Trees and foliage|dusty foliage|leaves dulled by a coat of fine dirt
+Trees and foliage|autumn color|leaves turned red, gold, or brown
+Trees and foliage|bare branches|a crown after the leaves have fallen
+Trees and foliage|leaf litter|a layer of fallen leaves on the ground
+Trees and foliage|needle duff|a springy brown carpet of conifer needles
+Trees and foliage|blossom drift|fallen petals scattered on a path
+Trees and foliage|buttress root|a wide flange of root at the base of a big tree
+Trees and foliage|cypress knee|a woody bump rising out of swamp water
+Trees and foliage|aerial root|a root growing down from a branch
+Trees and foliage|canopy|the continuous roof of leaves overhead
+Trees and foliage|understory|the shrubs and small trees beneath the tall ones
+Lived-in details|lantern over a door|a lamp hung where a door meets the night
+Lived-in details|bucket by a step|a pail left where someone will need it
+Lived-in details|coil of rope|rope wound and set on a dock or a floor
+Lived-in details|stacked crates|boxes piled where goods are moving
+Lived-in details|barrel|a bulging stave container with hoops
+Lived-in details|sack of grain|a cloth bag slumped against a wall
+Lived-in details|broom in the corner|a broom standing where sweeping stopped
+Lived-in details|doormat|a mat that takes the mud before the floor does
+Lived-in details|boot scraper|an iron edge by the door for mud
+Lived-in details|horseshoe|a shoe nailed up over a door
+Lived-in details|bell pull|a handle on a wire that rings deeper in the house
+Lived-in details|washing line|a rope strung for laundry
+Lived-in details|sheet on a line|one pale cloth moving in the wind
+Lived-in details|rain barrel|a barrel set under a downspout
+Lived-in details|gutter|the channel along a roof's edge
+Lived-in details|downspout|the pipe that brings roof water to the ground
+Lived-in details|nest under the eave|a nest tucked where the roof overhangs
+Lived-in details|mud swallow nest|a cup of mud stuck under a beam
+Lived-in details|weathervane|a turning ornament that shows the wind
+Lived-in details|smoking chimney|a chimney with a thread of smoke
+Lived-in details|cold chimney|a chimney with no smoke and a dark throat
+Lived-in details|neon sign|a bent tube of colored light in a window
+Lived-in details|chalkboard menu|a board written and wiped by hand
+Lived-in details|market awning|a canvas roof over a stall
+Lived-in details|fish crate|a box still wet from the catch
+Lived-in details|drying net|a net hung up so it can dry
+Lived-in details|buoy|a float marking a channel or a trap
+Lived-in details|anchor|a heavy hook of iron resting on a deck or a quay
+Lived-in details|wagon wheel|a spoked wheel leaning or still on its axle
+Lived-in details|handcart|a two-wheeled cart pulled by a person
+Lived-in details|wheelbarrow|a one-wheeled tray with handles
+Lived-in details|hitching post|a post where a horse is tied
+Lived-in details|mounting block|a step for getting onto a horse
+Lived-in details|water trough|a long basin for animals to drink
+Lived-in details|hand pump|a pump worked by a long handle
+Lived-in details|well cover|a lid over an open well
+Lived-in details|padlock|a loose lock closed through a hasp
+Lived-in details|key on a nail|a key hanging where everyone can find it
+Lived-in details|coat on a peg|a coat left where someone intends to return
+Lived-in details|muddy boots|boots set by the door, still wet
+Lived-in details|firewood stack|split wood piled so it can dry
+Lived-in details|chopping block|a stump or block scarred by an axe
+Lived-in details|grindstone|a round stone for sharpening, turned by hand or foot
+Lived-in details|anvil|a heavy iron block in a forge
+Lived-in details|forge glow|the lit heart of a blacksmith's fire
+Lived-in details|quench trough|the water a hot iron is plunged into
+Lived-in details|spinning wheel|a wheel for twisting fiber into thread
+Lived-in details|butter churn|a tall vessel with a dasher or a crank
+Lived-in details|milk can|a tall metal can for carrying milk
+Lived-in details|plow|a bladed frame for turning soil
+Lived-in details|scythe|a long curved blade leaning in a shed
+Lived-in details|scarecrow|a figure of sticks and old clothes in a field
+Lived-in details|beehive|a box or a skep of coiled straw for bees
+Lived-in details|chicken coop|a small house and a wire run
+Lived-in details|rabbit hutch|a raised wooden cage
+Lived-in details|hay pile|loose hay heaped in a loft or a field
+Lived-in details|feed bin|a bin of grain with a lid
+Lived-in details|ash heap|a pile of cold ash and cinders
+Lived-in details|privy|a small outhouse over a pit
+Lived-in details|copper boiler|a large copper vessel for heating wash water
+Lived-in details|tin bath|a metal tub brought out and filled
+Lived-in details|chamber pot|a lidded pot kept under a bed
+Lived-in details|towel on a rail|a towel hanging where hands are washed
+Lived-in details|candle stub|a candle burned down to a short end
+Lived-in details|rushlight|a rush dipped in fat, a poor candle
+Lived-in details|kettle on a hook|a kettle hung where it can boil
+Lived-in details|blackened pot|a cooking pot darkened by many fires
+Lived-in details|clay storage jar|a large ceramic jar for oil, grain, or water
+Lived-in details|wine cask|a barrel lying on its side for wine
+Lived-in details|string of garlic|bulbs braided and hung to dry
+Lived-in details|braid of onions|onions plaited by their dried stems
+Lived-in details|dried peppers|pods hung in a string until they stiffen
+Lived-in details|cheesecloth|a loose weave laid over a crock or a pan
+Lived-in details|block and cleaver|a cutting block and a heavy wide knife
+Lived-in details|marble slab|a cool stone surface for pastry or meat
+Lived-in details|shop bell|a bell that rings when the door opens
+Lived-in details|stone lantern|a carved stone lamp, often in a garden
+Lived-in details|incense coil|a spiral of incense hanging and smoking
+Lived-in details|votive candles|small candles set in a row or a niche
+Lived-in details|offering bowl|a bowl left at a shrine with a gift in it
+Lived-in details|prayer flags|rectangles of cloth strung so the wind moves them
+Lived-in details|paper lantern|a light frame of paper around a flame or a bulb
+Lived-in details|bulletin board|a board layered with pinned paper
+Lived-in details|pinned notice|a single sheet tacked where people will see it
+Lived-in details|letter box|a slot or a box for mail
+Lived-in details|key rack|a row of hooks with labeled keys
+Lived-in details|stopped clock|a clock whose hands have not moved
+Lived-in details|barometer|a wall instrument that answers to the air
+Lived-in details|peeling paint|paint lifting in curls from wood or plaster
+Lived-in details|fresh limewash|a wall newly brushed white or pale
+Lived-in details|cracked plaster|plaster split to show the wall beneath
+Lived-in details|exposed beam|a structural timber left in view
+Lived-in details|smoke-blackened beam|a beam stained by years of hearth smoke
+Lived-in details|floorboard gap|a dark line between old boards
+Lived-in details|stone flag|a large flat floor stone
+Lived-in details|packed-earth floor|a floor of earth beaten hard
+Lived-in details|rush matting|a floor covering woven of rushes
+Lived-in details|hearthstone|the flat stone that forms the hearth
+Lived-in details|andiron|a firedog that holds logs up off the hearth
+Lived-in details|coal hod|a portable container of coal
+Lived-in details|fire screen|a screen set in front of an open fire
+Lived-in details|bread peel|a long paddle for sliding loaves into an oven
+Lived-in details|salt box|a small lidded box kept near the stove
+Trees and foliage|oak|a broad tree of lobed leaves and a heavy crown
+Trees and foliage|willow|a tree of long hanging shoots, usually beside water
