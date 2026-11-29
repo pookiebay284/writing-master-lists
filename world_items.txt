@@ -798,3 +798,403 @@ Lived-in details|bread peel|a long paddle for sliding loaves into an oven
 Lived-in details|salt box|a small lidded box kept near the stove
 Trees and foliage|oak|a broad tree of lobed leaves and a heavy crown
 Trees and foliage|willow|a tree of long hanging shoots, usually beside water
+Forest|old-growth stand|a wood of large old trees and a deep, uneven floor
+Forest|second-growth woods|a forest grown back after cutting or fire
+Forest|cathedral grove|tall trunks set apart like columns
+Forest|nurse log|a fallen trunk with young trees rooted in the rot
+Forest|root plate|the disk of roots standing up where a tree fell
+Forest|snag|a dead tree that has not fallen yet
+Forest|wolf tree|a broad old tree that grew for years with no neighbors
+Forest|clearing|an opening where the sky shows through the trees
+Forest|glade|a small grassy opening inside a wood
+Forest|copse|a small group of trees
+Forest|spinney|a little thicket of trees and brush
+Forest|thicket|young growth packed too tight to walk straight
+Forest|deadfall|trunks and limbs fallen into one tangle
+Forest|blowdown|a patch of trees thrown by a single wind
+Forest|widowmaker|a dead limb hung overhead, not yet down
+Forest|lightning scar|a pale strip where a strike tore the bark
+Forest|charred trunk|a trunk blackened and still standing
+Forest|resin weep|sticky sap running from a wound
+Forest|burl|a hard swollen knot on a trunk
+Forest|bracket fungus|a woody shelf growing out of the wood
+Forest|lichen beard|pale strands hanging from a branch
+Forest|moss sleeve|moss coating the wet side of a trunk
+Forest|hollow tree|a living trunk empty enough to step into
+Forest|den tree|a hollow tree with a worn entrance hole
+Forest|woodpecker hole|a round nest hole in dead wood
+Forest|twin trunks|two stems from one root
+Forest|fused trunks|trees grown together until the bark joins
+Forest|exposed roots|roots crossing the path like uneven steps
+Forest|root stair|roots worn into footholds on a slope
+Forest|sapling thicket|a crowd of thin young trees
+Forest|whip stem|a young tree no thicker than a thumb
+Forest|seedling carpet|the floor covered in tiny new trees
+Forest|canopy gap|a hole in the leaf roof where a tree came down
+Forest|sun fleck|a moving patch of sunlight on the floor
+Forest|light shaft|a column of sun through mist or dust
+Forest|green shade|daylight gone green under the leaves
+Forest|dripping canopy|water still falling from leaves after the rain
+Forest|forest floor|litter, moss, and low plants under the trees
+Forest|leaf mold|dark crumbled leaves becoming soil
+Forest|humus|soft dark soil made of decayed plants
+Forest|needle floor|a path of conifer needles that muffles steps
+Forest|acorn mast|a heavy fall of acorns under the oaks
+Forest|cone litter|spent cones under the conifers
+Forest|rubbed bark|bark polished smooth by animals
+Forest|clawed bark|vertical tears where something climbed
+Forest|bark plate|a thick slab of bark loosened from the trunk
+Forest|furrowed bark|bark split into deep ridges
+Forest|deer path|a narrow trail kept open by deer
+Forest|hoof print|one print pressed into forest mud
+Forest|fox earth|a burrow in a bank with a fan of dug soil
+Forest|badger sett|a burrow with several mouths in a wooded bank
+Forest|bear wallow|a muddy hollow rolled and used again
+Forest|anthill|a mound of fine soil in a sunny gap
+Forest|termite mound|a hard earth tower in a dry wood
+Forest|rotting stump|a stump soft enough to fall apart
+Forest|sawn stump|a flat stump with the saw marks still on it
+Forest|slash pile|branches heaped after a cutting
+Forest|skid trail|a raw track where logs were dragged
+Forest|logging road|a rough road cut to take the timber out
+Forest|puncheon|split logs laid as a walk over wet ground
+Forest|blazed tree|a tree with bark cut away to mark the route
+Forest|trail blaze|a paint mark or a cut that says the path goes on
+Forest|forest edge|the line where the trees stop
+Forest|brush line|the tangled shrubs at the edge of a wood
+Forest|bramble wall|a barrier of thorny canes
+Forest|blackberry tangle|arched canes hooked across a gap
+Forest|nettle patch|stinging stems in a damp opening
+Forest|skunk cabbage|broad leaves in a wet seep under the trees
+Forest|fern gully|a small ravine floored with ferns
+Forest|sword-fern slope|a hillside covered in stiff ferns
+Forest|horsetail stand|jointed green stalks in a wet spot
+Forest|tree fern|a fern with a trunk and a crown of fronds
+Forest|liana|a woody vine as thick as a rope between trunks
+Forest|hanging vine|a vine dropped from above in a loop
+Forest|epiphyte|a plant sitting on a branch instead of in the soil
+Forest|bromeliad|a leaf rosette perched on a tropical branch
+Forest|orchid on a branch|a flower rooted in bark, not in the ground
+Forest|vine maple|a small many-stemmed tree bent over the trail
+Forest|hemlock grove|a dark stand of fine, drooping needles
+Forest|Douglas-fir stand|very tall straight trunks with thick corky bark
+Forest|ponderosa grove|widely spaced pines with plated orange bark
+Forest|lodgepole thicket|thin pines grown so close the light fails
+Forest|bristlecone grove|twisted ancient pines on a high dry slope
+Forest|sequoia grove|immense reddish trunks in a mountain grove
+Forest|southern beech forest|a cool forest of small-leaved southern beeches
+Forest|gallery forest|a ribbon of trees following a river through open country
+Forest|riparian wood|the trees that belong on a stream bank
+Forest|cottonwood bottom|a low wood of big pale-leaved trees by a river
+Forest|alder carr|a wet wood of alders in soft ground
+Forest|willow thicket|a dense low wood that is hard to push through
+Forest|swamp timber|trees standing in still dark water
+Forest|flooded timber|trunks rising out of a backed-up lake or river
+Forest|beaver pond|still water held by a dam of sticks
+Forest|beaver dam|a wall of branches, mud, and peeled sticks
+Forest|beaver lodge|a dome of sticks in the water or on the bank
+Forest|gnawed stump|a stump chewed to a point
+Forest|logjam|trunks wedged across a stream
+Forest|debris dam|branches and leaves naturally damming a creek
+Forest|riffle|a shallow fast stretch over stones
+Forest|undercut bank|a bank hollowed out under the waterline
+Forest|forest seep|water oozing from a slope under the trees
+Forest|creek bottom|the low wet ground a forest stream has made
+Forest|ravine|a steep narrow valley, usually wooded
+Forest|draw|a shallow fold that gathers water down a hill
+Forest|wooded hollow|a low darker place among the trees
+Forest|north-slope wood|a forest that stays damp out of the direct sun
+Forest|krummholz|trees twisted flat by the wind at the tree line
+Forest|flagged tree|a tree with branches only on the sheltered side
+Forest|mist in the trunks|fog standing between the trees and hiding the tops
+Forest|charcoal hearth|a round platform where wood was burned for charcoal
+Forest|sawpit|a pit where a log was sawn from above and below
+Forest|fire tower|a lookout cabin raised above the canopy
+Forest|trailhead board|the sign where a forest path begins
+Forest|register box|a box for walkers to write that they passed
+Forest|branch lean-to|a rough shelter of poles and boughs
+Forest|fire-stone ring|stones set around a campfire, black on the inside
+Forest|cold campfire|ash and half-burned sticks, no longer warm
+Forest|devil's club|a tall spiny shrub of wet northern woods
+Forest|salal|a tough shrub with leathery evergreen leaves
+Forest|huckleberry bush|a low shrub of small leaves and dark berries
+Forest|rhododendron thicket|an evergreen tangle that can close a trail
+Forest|cycad|a stout plant with a crown of stiff palm-like leaves
+Forest|palm thicket|palms standing close enough to make a shade
+Forest|buttress grove|tropical trees whose roots flare out like walls
+Forest|root maze|a floor of looping roots you have to pick through
+Forest|webs across the gap|spider silk strung between trunks at face height
+Forest|owl roost|a branch whitened underneath where a bird sits
+Forest|fallen nest|a nest on the ground after wind or a fall
+Forest|den mouth|a dark hole at the base of a tree or a rock
+Forest|salt lick|mineral soil pawed open by animals
+Forest|game scrape|a pawed patch of leaves on the floor
+Forest|root-laced trail|a path knotted with roots
+Forest|mossy boulder|a stone gone green on the forest floor
+Forest|nurse stump|a stump with new plants growing out of the top
+Forest|caught tree|a fallen tree hung in the branches of another
+Forest|jackstraw|fallen trunks lying across each other
+Forest|stag-headed tree|a live tree whose crown is already dead
+Forest|cedar swamp|a wet wood of cedars, dim and soft underfoot
+Forest|duff|the half-rotted layer just under the fresh litter
+Forest|mushroom ring|a circle of fungi in a grassy opening
+Forest|shelf of conks|several hard fungi stacked on one dead trunk
+Underground|tunnel mouth|the dark opening where a passage meets the day
+Underground|tunnel portal|a built face of stone or concrete around the entrance
+Underground|adit|a horizontal passage driven into a hillside
+Underground|mine shaft|a vertical opening down into a mine
+Underground|headframe|the tower over a shaft that works the hoist
+Underground|shaft cage|the lift that rides up and down a shaft
+Underground|drift|a horizontal tunnel following a vein of ore
+Underground|crosscut|a tunnel driven across the rock to reach a vein
+Underground|stope|the open room where the ore was taken out
+Underground|mine gallery|a passage kept open for travel underground
+Underground|timbered tunnel|a tunnel held up by wooden frames
+Underground|timber set|posts and a cap holding up a roof
+Underground|pit prop|a single post set under a weak roof
+Underground|rock-bolted roof|a ceiling pinned to the rock with metal bolts
+Underground|brick-lined tunnel|a tunnel whose arch is old brick
+Underground|concrete culvert|a box or pipe for water, big enough to walk
+Underground|storm drain|the dark pipe or box that carries floodwater
+Underground|sewer gallery|a walkable brick or concrete sewer
+Underground|subway tunnel|a rail tunnel under a city
+Underground|running tunnel|the bore trains use between stations
+Underground|cross-passage|a short link between two parallel tunnels
+Underground|service tunnel|a passage for pipes, cables, and workers
+Underground|utility tunnel|a corridor of pipes under a street
+Underground|steam tunnel|a hot passage lined with insulated pipes
+Underground|cable duct|a narrow concrete run for wires
+Underground|cut-and-cover|a tunnel built in a trench and then roofed
+Underground|tunnel crown|the curved top of a tunnel
+Underground|tunnel invert|the floor of a tunnel
+Underground|refuge niche|a recess to stand in while something passes
+Underground|ventilation shaft|a vertical hole that lets the underground breathe
+Underground|air door|a mine door that steers the airflow
+Underground|manway|a route underground meant for people, not ore
+Underground|ladderway|ladders between one mine level and the next
+Underground|ore chute|a steep hole ore is dropped through
+Underground|winze|a small internal shaft between levels
+Underground|collecting sump|the low pit where underground water gathers
+Underground|lamp beam|the small moving circle of a helmet lamp
+Underground|lamp niche|a ledge where a lamp used to be set
+Underground|soot-blackened roof|a ceiling stained by smoke from lamps or fires
+Underground|cave mouth|the entrance, with a lip of shade beyond it
+Underground|twilight zone|the part of a cave that still gets some day
+Underground|dark zone|the cave past the last of the daylight
+Underground|rock shelter|a shallow cave under an overhang, open to the air
+Underground|cliff overhang|a roof of rock with no deep cave behind it
+Underground|sea cave|a cave cut by waves at the foot of a cliff
+Underground|blowhole|a hole where wave pressure throws spray upward
+Underground|grotto|a small cave, often with water in it
+Underground|lava tube|a tunnel left when flowing lava drained away
+Underground|tube skylight|a hole where a lava-tube roof fell in
+Underground|show cave|a cave with a path and lights for visitors
+Underground|dripstone|stone built up by dripping mineral water
+Underground|stalactite|a stone icicle hanging from the roof
+Underground|stalagmite|a mound built up from drops on the floor
+Underground|joined column|a stalactite and stalagmite that have met
+Underground|flowstone|a sheet of mineral over a wall or a floor
+Underground|cave drapery|thin folded sheets of stone like cloth
+Underground|soda straw|a thin hollow stalactite, still a tube
+Underground|helictite|a twisted stone growth that ignores down
+Underground|rimstone pool|a cave pool with a raised mineral rim
+Underground|cave pearl|a smooth round stone grown in a pool
+Underground|moonmilk|a soft white mineral paste on the wall
+Underground|cave popcorn|knobby mineral buds on the rock
+Underground|boxwork|a honeycomb of thin mineral fins
+Underground|gypsum flower|a curling crystal on the cave surface
+Underground|scalloped wall|a wall scooped by water that used to flow
+Underground|water-cut tube|a smooth passage carved when it was full of water
+Underground|stream canyon|a tall narrow cave cut by a free-flowing stream
+Underground|keyhole passage|a round tube sitting on top of a narrower canyon
+Underground|crawlway|a passage only hands and knees will fit
+Underground|squeeze|a gap you have to breathe out to pass
+Underground|boulder choke|a way blocked by fallen blocks
+Underground|breakdown pile|rock that has fallen from the roof
+Underground|underground river|a stream running in the dark
+Underground|flooded sump|a passage full of water to the roof
+Underground|resurgence|where an underground river comes back to day
+Underground|swallet|where a surface stream sinks into the ground
+Underground|doline|a bowl-shaped sink in limestone country
+Underground|blind valley|a valley that ends where the water goes under
+Underground|dry valley|a valley whose stream now runs underground
+Underground|vertical entrance|a cave mouth that drops straight down
+Underground|roof shaft|a hole going up from a cave into the rock above
+Underground|chimney slot|a narrow vertical crack climbed from the inside
+Underground|cut handholds|grips or steps carved for a descent
+Underground|bat roost|a ceiling crowded with bats
+Underground|guano pile|a mound of bat droppings on the floor
+Underground|ice cave|a cave of ice, or a cave that keeps ice all summer
+Underground|glacier cave|a cave melted into the body of a glacier
+Underground|snow tunnel|a passage dug or melted through snow
+Underground|catacomb|an underground cemetery of passages
+Underground|ossuary|a room or a passage where bones are stacked
+Underground|grave niche|a body-sized slot cut in a wall
+Underground|arched grave|a burial niche under a carved arch
+Underground|urn wall|a wall of small niches for funeral urns
+Underground|burial chamber|a room made to hold the dead
+Underground|passage grave|a stone tomb entered by a narrow passage
+Underground|chambered cairn|a stone mound with rooms inside it
+Underground|barrow|an earth mound raised over a burial
+Underground|grave mound|a low hill that is a tomb
+Underground|souterrain|a stone-lined passage under a house or a field
+Underground|underground tomb|a chamber cut down into the rock
+Underground|rock-cut tomb|a grave carved into a cliff face
+Underground|painted tomb|a burial room whose color is still on the walls
+Underground|coffin chamber|a room built around a stone coffin
+Underground|rock-cut church|a church hollowed out of living rock
+Underground|cave temple|a shrine carved back into a cliff
+Underground|columned cistern|an underground water hall full of columns
+Underground|buried cistern|a tank for water, roofed with earth or stone
+Underground|qanat|a gently sloping tunnel that brings water from higher ground
+Underground|qanat shaft|one of the vertical wells along that water tunnel
+Underground|cistern mouth|the opening where water is drawn from below
+Underground|well shaft|the round drop of a well
+Underground|bunker|a buried shelter under a thick roof
+Underground|pillbox|a small concrete fort with narrow slits
+Underground|dugout|a shelter scooped into the ground or a bank
+Underground|trench|a ditch deep enough to walk in under cover
+Underground|linking trench|a narrow ditch between fighting positions
+Underground|powder magazine|a store for powder, often banked with earth
+Underground|air-raid shelter|an underground room for people during an attack
+Underground|refuge chamber|a sealed room in a mine where people can wait
+More landscape|drumlin|a smooth glacial hill, steep at one end
+More landscape|esker|a winding gravel ridge left by meltwater under ice
+More landscape|kettle pond|a pond in the hole a melted ice block left
+More landscape|outwash plain|a flat of sand and gravel spread by meltwater
+More landscape|loess bluff|a steep face of windblown silt
+More landscape|badlands|a maze of barren hills and sharp little gullies
+More landscape|hoodoo|a spire of soft rock with a harder cap
+More landscape|butte|a flat-topped hill with steep sides
+More landscape|mesa|a wide flat hill edged with cliffs
+More landscape|plateau|a high, broad flat of land
+More landscape|cuesta|a ridge with one steep face and a long gentle back
+More landscape|hogback|a sharp ridge of rock tilted on edge
+More landscape|white cliff|a chalk or limestone face, pale in the sun
+More landscape|natural arch|a hole worn through a wall of rock
+More landscape|window rock|rock pierced so the sky shows through
+More landscape|balanced rock|a boulder left sitting on a narrower base
+More landscape|pedestal rock|a stone shaped like a mushroom by the wind
+More landscape|yardang|a ridge carved by wind in a dry place
+More landscape|playa|a flat bed where a lake has dried
+More landscape|alkali flat|a pale crust of salts on a dry lake
+More landscape|oasis|green ground where water reaches the surface
+More landscape|palm oasis|palms crowded around desert water
+More landscape|wadi|a desert valley that floods only after rain
+More landscape|gulch|a narrow rocky ravine
+More landscape|arroyo|a steep-sided channel, usually dry
+More landscape|coulee|a deep dry valley, or an old flood channel
+More landscape|dale|a gentle valley
+More landscape|glen|a narrow valley with a stream
+More landscape|strath|a wide flat valley floor
+More landscape|corrie|a high mountain bowl carved by ice
+More landscape|tarn|a small lake held in a mountain bowl
+More landscape|arete|a knife-edge ridge between two ice-cut bowls
+More landscape|mountain col|a high pass between peaks
+More landscape|horn peak|a summit sharpened on several sides by ice
+More landscape|nunatak|a rock peak sticking out of an ice sheet
+More landscape|icefall|glacier ice broken into a frozen cascade
+More landscape|crevasse|a crack in the ice of a glacier
+More landscape|serac|a tower of ice among the broken blocks
+More landscape|bergschrund|the gap where a glacier pulls away from the headwall
+More landscape|side moraine|debris ridged along the flank of a glacier
+More landscape|ice-front lake|a lake lying against the end of the ice
+More landscape|meltwater stream|a milky stream running off a glacier
+More landscape|pingo|a hill cored with ice in frozen ground
+More landscape|stone rings|circles of rock sorted by freezing and thawing
+More landscape|boulder field|large rocks spread with little soil between them
+More landscape|tor|a stack of jointed blocks on a hilltop
+More landscape|granite dome|a bald rounded mass of granite
+More landscape|slickrock|smooth bare sandstone
+More landscape|bedrock pothole|a round hole drilled in rock by spinning stones
+More landscape|rapids|a river broken by rocks and speed
+More landscape|cataract|a large fall or a violent rapid
+More landscape|cascade|water dropping in a series of steps
+More landscape|veil fall|a fall thin enough to see the cliff behind it
+More landscape|dry fall|a cliff where the waterfall has gone
+More landscape|pouroff|the lip where a desert stream drops
+More landscape|vernal pool|a shallow pond that lasts only part of the year
+More landscape|river meander|a lazy bend in a slow river
+More landscape|cutbank|the steep outer bank a river is eating
+More landscape|point bar|the low sand or gravel on the inside of a bend
+More landscape|billabong|a still backwater left beside a river
+More landscape|bayou|a slow marshy watercourse
+More landscape|slough|a muddy side channel
+More landscape|muskeg|northern bog of moss, water, and stunted trees
+More landscape|quaking bog|peat that shakes because it is floating
+More landscape|bog pool|a dark still pool in the peat
+More landscape|heath|open country of low shrubs on poor soil
+More landscape|moor|high open ground of heather, grass, and peat
+More landscape|blanket bog|peat spread over a whole hillside
+More landscape|machair|shell-sand grassland behind a beach
+More landscape|dune slack|a damp hollow between sand dunes
+More landscape|blowout|a hollow where the wind tore a dune open
+More landscape|foredune|the first ridge of sand behind the beach
+More landscape|crescent dune|a dune with horns pointing downwind
+More landscape|sand sea|a region of dunes, not a single hill
+More landscape|stone desert|a flat of wind-polished pebbles
+More landscape|inselberg|a lone rock hill rising from a plain
+More landscape|kopje|a small hill of piled boulders
+More landscape|table mountain|a summit flat on top and sheer at the sides
+More landscape|karst tower|a steep limestone hill left in a plain
+More landscape|polje|a large flat-floored hollow in limestone country
+More landscape|fjord|a deep sea inlet between steep mountains
+More landscape|skerry|a small rocky islet
+More landscape|tombolo|a bar of sand tying an island to the land
+More landscape|sand spit|a finger of beach growing out into the water
+More landscape|barrier island|a long low island sheltering the coast behind it
+More landscape|lagoon|shallow water closed in by a reef, a spit, or an island
+More landscape|estuary|a river widened where it meets the tide
+More landscape|salt marsh|grass on a flat the tide still covers
+More landscape|wave-cut platform|a rock flat at the foot of a sea cliff
+More landscape|raised beach|an old shore now standing above the sea
+More landscape|rock pool|a pool left in the rocks at low tide
+More landscape|wrack line|the band of weed and rubbish at the last high tide
+More landscape|driftwood pile|wood thrown up and left in a heap
+More landscape|high-water mark|the stain that shows where the water reached
+More landscape|loch|a lake, or a narrow inlet of the sea among hills
+More landscape|millpond|still water held behind a mill dam
+More landscape|dew pond|a small pond made on dry high ground
+More landscape|village pond|the pond in the middle of a settlement
+More landscape|alluvial fan|a fan of gravel where a stream leaves the mountains
+More landscape|bajada|a long slope made of fans that have grown together
+Ruins, camps, and working ground|standing arch|an arch left after the wall around it fell
+Ruins, camps, and working ground|fallen column drum|a round slice of column lying in the grass
+Ruins, camps, and working ground|open mosaic|a patterned floor with the building gone
+Ruins, camps, and working ground|robbed wall|a wall whose good stones have been taken for reuse
+Ruins, camps, and working ground|foundation course|only the bottom layer of a building left
+Ruins, camps, and working ground|ghost road|a road still visible as a line in the grass
+Ruins, camps, and working ground|green lane|an unpaved lane between hedges or banks
+Ruins, camps, and working ground|drove road|a wide old track for moving herds
+Ruins, camps, and working ground|ridgeway|a path that stays on the high ground
+Ruins, camps, and working ground|pilgrim road|a long route worn by people going to a shrine
+Ruins, camps, and working ground|hairpin bend|a turn so tight the road doubles back on itself
+Ruins, camps, and working ground|shelf road|a road cut as a ledge in a cliff
+Ruins, camps, and working ground|corniche|a cliff road above the sea
+Ruins, camps, and working ground|stone aqueduct|a bridge whose job is to carry water
+Ruins, camps, and working ground|canal aqueduct|a bridge carrying a canal across a valley
+Ruins, camps, and working ground|canal mooring|boats tied along a still bank
+Ruins, camps, and working ground|drying sails|sails hung up so they will not rot
+Ruins, camps, and working ground|net loft|a room upstairs where nets are spread and mended
+Ruins, camps, and working ground|fish-drying rack|poles with split fish hung in the air
+Ruins, camps, and working ground|kelp shore|a beach roped with strands of brown kelp
+Ruins, camps, and working ground|sheepfold|a pen of stone or hedge
+Ruins, camps, and working ground|pinfold|a small pound where stray animals were held
+Ruins, camps, and working ground|bothy|a plain hut left unlocked for travelers
+Ruins, camps, and working ground|shieling|a rough hut on the high summer pasture
+Ruins, camps, and working ground|mountain refuge|a hut built so people can wait out weather
+Ruins, camps, and working ground|bell tent|a round canvas tent hung from one pole
+Ruins, camps, and working ground|ridge tent|a tent held by a pole at each end
+Ruins, camps, and working ground|guy line|a rope from the tent down to a peg
+Ruins, camps, and working ground|stick tripod|three poles lashed to hang a pot over the fire
+Ruins, camps, and working ground|blackened fire ring|stones sooted on the inner faces
+Ruins, camps, and working ground|abandoned camp|cold ash and whatever was left behind
+Ruins, camps, and working ground|shell midden|a heap of old shells where meals were eaten
+Ruins, camps, and working ground|quarry face|the cliff a quarry is cutting
+Ruins, camps, and working ground|quarry pool|still water in a hole where stone was taken
+Ruins, camps, and working ground|spoil heap|the waste pile beside a mine or a dig
+Ruins, camps, and working ground|gravel pit|a scooped pit of sand and stone
+Ruins, camps, and working ground|lime kiln|a stone furnace for burning limestone
+Ruins, camps, and working ground|bottle kiln|a kiln shaped like a bottle, for brick or pots
+Ruins, camps, and working ground|log pond|a pond where cut logs are kept floating
+Ruins, camps, and working ground|timber yard|stacks of sawn wood in the open
