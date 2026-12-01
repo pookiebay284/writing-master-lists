@@ -1,0 +1,590 @@
+More tones|affably|in a friendly, easy way
+More tones|agreeably|as if glad to go along
+More tones|amiably|with good-natured warmth
+More tones|amicably|without wanting a fight
+More tones|artificially|the feeling put on
+More tones|audibly|loud enough to be heard on purpose
+More tones|bitingly|with a bite in the word
+More tones|blearily|as if not fully awake
+More tones|blithely|lightly, missing the harm
+More tones|bloodlessly|with the feeling pressed out
+More tones|boastfully|so the credit stays with the speaker
+More tones|boyishly|with a young, unguarded enthusiasm
+More tones|brashly|bold and a little rude
+More tones|brazenly|without shame
+More tones|breezily|as if it were easy
+More tones|briefly|in few words
+More tones|brilliantly|with a bright, polished finish
+More tones|broodingly|from under a dark thought
+More tones|bumpily|the sentence not smooth
+More tones|busily|while already doing something else
+More tones|caressingly|as if the words were a touch
+More tones|caustically|meant to burn a little
+More tones|charmingly|to be liked while saying it
+More tones|chattily|as if this were small talk
+More tones|childishly|with a young, unreasonable edge
+More tones|chidingly|a scold kept mild
+More tones|chirpily|bright and birdlike
+More tones|chokingly|the words catching
+More tones|chummily|too familiar, on purpose
+More tones|clammily|damp with nerves
+More tones|clearly|so there is no missing it
+More tones|cloyingly|sweet past the point of comfort
+More tones|clumsily|the wording awkward in the mouth
+More tones|coarsely|rough language, rough delivery
+More tones|coherently|in an order that can be followed
+More tones|cold-bloodedly|without heat or mercy
+More tones|collectedly|held together
+More tones|comfortably|as if the chair and the truth both fit
+More tones|companionably|as one of the group
+More tones|complainingly|a grievance in the tone
+More tones|composedly|calm because it is being managed
+More tones|concisely|cut down to what matters
+More tones|conscientiously|careful to get it right
+More tones|contentedly|pleased with how things are
+More tones|conversationally|as if this were ordinary talk
+More tones|coquettishly|playful and inviting
+More tones|cordially|proper warmth
+More tones|cozily|close and unhurried
+More tones|craftily|with a plan under the words
+More tones|crankily|irritable from being bothered
+More tones|cravenly|from fear, and small with it
+More tones|creakily|the voice dry and old
+More tones|credulously|ready to believe
+More tones|croakily|low and rough in the throat
+More tones|cruelly|meaning the hurt
+More tones|cunningly|clever, and not innocent
+More tones|cynically|expecting the worst version
+More tones|daintily|too fine for the room
+More tones|dangerously|with a threat under the calm
+More tones|dauntlessly|not turned aside by fear
+More tones|deadly|quiet, and serious about harm
+More tones|deadpanly|no joke showing on the voice
+More tones|deafeningly|too loud for the space
+More tones|deceptively|smooth while hiding the truth
+More tones|decidedly|the mind already made up
+More tones|decorously|fit for a formal room
+More tones|deeply|from far down
+More tones|defeatedly|the fight already over in the voice
+More tones|deftly|skillfully, without showing off
+More tones|deliriously|past sense, from joy or fever
+More tones|demurely|modest, eyes and voice both lowered
+More tones|deprecatingly|making less of herself as she says it
+More tones|desolately|as if nothing good is left
+More tones|despairingly|hope already spent
+More tones|despicably|with open meanness
+More tones|devoutly|as if it were sacred
+More tones|diabolically|pleased by the damage
+More tones|diffidently|unsure she should be speaking
+More tones|dignifiedly|keeping rank and calm
+More tones|disagreeably|unpleasant on purpose
+More tones|disarmingly|so honest the guard drops
+More tones|disconcertedly|thrown off, and sounding it
+More tones|disconsolately|unable to be comforted
+More tones|discontentedly|not satisfied, and not hiding it
+More tones|disgracefully|ashamed of the thing being said
+More tones|disgustedly|the words rejecting the thing
+More tones|disheartenedly|courage gone out of the voice
+More tones|dishonestly|the lie audible
+More tones|disinterestedly|no stake in the outcome
+More tones|disparagingly|talking the thing down
+More tones|distinctly|each word separate and clear
+More tones|distressingly|the pain leaking into the sound
+More tones|distrustfully|not willing to believe the listener
+More tones|doggedly|refusing to drop it
+More tones|donnishly|like a lecturer who enjoys the lecture
+More tones|dourly|severe and unsmiling
+More tones|drawlingly|the words stretched
+More tones|drearily|dull and depressing
+More tones|drolly|dryly funny
+More tones|drunkenly|the drink in the consonants
+More tones|easily|without strain
+More tones|ebulliently|bubbling over
+More tones|edgily|a sharp edge left on the sentence
+More tones|eerily|so it raises the skin
+More tones|effusively|too much feeling, poured out
+More tones|elaborately|with extra curves and clauses
+More tones|elegantly|spare and well made
+More tones|eloquently|the right words, in the right order
+More tones|emotionally|the feeling not edited out
+More tones|enchantingly|meant to charm
+More tones|endearingly|so the listener softens
+More tones|endlessly|as if she could go on
+More tones|engagingly|pulling the listener in
+More tones|equably|even-tempered
+More tones|erratically|the tone jumping
+More tones|evasively|not landing on the answer
+More tones|exactingly|picky about each word
+More tones|expansively|taking up time and air
+More tones|experimentally|trying the sentence out
+More tones|explicitly|nothing left implied
+More tones|expressionlessly|no feeling offered with the words
+More tones|expressively|the voice acting the meaning
+More tones|exultantly|glorying in it
+More tones|falsely|the warmth or the fact not real
+More tones|familiarly|as if they were closer than they are
+More tones|fanatically|past argument
+More tones|fancifully|more pretty than true
+More tones|fantastically|as if the story were unreal
+More tones|fastidiously|fussy about how it is said
+More tones|fatally|as if the ending is already decided
+More tones|fatuously|silly and pleased with it
+More tones|feelingly|from real feeling
+More tones|ferociously|with savage energy
+More tones|feverishly|hot, fast, and a little sick
+More tones|finely|with a thin, careful edge
+More tones|fishily|so it smells like a lie
+More tones|fixedly|stuck on one point
+More tones|flamboyantly|for the show of it
+More tones|fleetingly|there and then gone
+More tones|floridly|too much ornament
+More tones|fluently|without a search for words
+More tones|foolishly|knowing it sounds unwise
+More tones|forbiddingly|so the listener should stop
+More tones|forthrightly|straight at the fact
+More tones|formidably|hard to argue with
+More tones|foxily|clever and not quite trustworthy
+More tones|fractiously|quarrelsome
+More tones|freely|without guarding the words
+More tones|frenziedly|out of control with speed
+More tones|freshly|as if just thought of
+More tones|fretfully|worried and picking at it
+More tones|friendlily|in a friendly voice
+More tones|frighteningly|so the threat is the point
+More tones|frigidly|colder than mere politeness
+More tones|frivolously|not taking it seriously
+More tones|frowningly|the frown in the voice
+More tones|fulsomely|praise laid on too thick
+More tones|fumblingly|losing the words while using them
+More tones|fussily|bothered by small things
+More tones|gamely|willing, even if it is hard
+More tones|garishly|loud and in bad taste
+More tones|gaspingly|between gasps
+More tones|gaudily|showy and cheap
+More tones|genially|kindly and at ease
+More tones|genteelly|refined, and a little distant
+More tones|genuinely|the feeling real
+More tones|girlishly|light and young
+More tones|gladly|pleased to say it
+More tones|glaringly|with a glare in the sound
+More tones|glibly|smooth, and too easy
+More tones|gloriously|as if this were a triumph
+More tones|glowingly|full of warm praise
+More tones|good-humoredly|the joke friendly
+More tones|good-naturedly|no sting intended
+More tones|goofily|silly on purpose
+More tones|greasily|slick and unpleasant
+More tones|greedily|wanting more as she speaks
+More tones|grindingly|through the teeth, slow
+More tones|groggily|not awake enough for the sentence
+More tones|grouchily|in a bad temper
+More tones|grumblingly|a complaint under the words
+More tones|gushingly|praise or feeling poured too fast
+More tones|gutturally|from deep in the throat
+More tones|habitually|the way she always says it
+More tones|hatefully|the hate not disguised
+More tones|heartily|with the whole chest
+More tones|heedlessly|without watching the damage
+More tones|helplessly|unable to stop the words
+More tones|hideously|so the ugliness is the point
+More tones|histrionically|acting it larger than life
+More tones|horribly|as if the thing is dreadful
+More tones|hostilely|an enemy's tone
+More tones|huffily|offended and puffed up
+More tones|humorlessly|no joke available
+More tones|idiotically|foolish, and sounding it
+More tones|impertinently|rude beyond her place
+More tones|incautiously|without watching her mouth
+More tones|incessantly|on and on
+More tones|incisively|cutting straight to the point
+More tones|incoherently|the sense not holding
+More tones|indulgently|as if spoiling the listener
+More tones|ineptly|badly, and without skill
+More tones|inertly|with no life in it
+More tones|ingratiatingly|working to be liked
+More tones|innocently|as if she does not see the harm
+More tones|insanely|past a reasonable tone
+More tones|insincerely|the feeling fake
+More tones|insolently|rude and proud of it
+More tones|instinctively|before she could plan it
+More tones|insultingly|built to land as an insult
+More tones|intelligibly|able to be understood
+More tones|intently|the whole mind on the sentence
+More tones|irately|angrily, in a formal key
+More tones|jauntily|cheerful and a bit cocky
+More tones|jeeringly|mocking out loud
+More tones|jerkily|the phrases not connecting
+More tones|jocularly|joking, heavily
+More tones|jollily|cheerful and hearty
+More tones|jovially|full of good fellowship
+More tones|jubilantly|rejoicing
+More tones|judiciously|weighing the words
+More tones|laboriously|each word work
+More tones|lackadaisically|without caring if it lands
+More tones|lamely|a weak finish
+More tones|languidly|slow and unbothered
+More tones|lasciviously|sexual hunger in the voice
+More tones|lavishly|more praise or detail than needed
+More tones|learnedly|showing the study
+More tones|lecherously|a dirty enjoyment
+More tones|lengthily|taking too long
+More tones|lewdly|crude on purpose
+More tones|licentiously|without shame about desire
+More tones|lightly|not letting it weigh much
+More tones|liltingly|a tune in the speech
+More tones|limply|no force left
+More tones|lispingly|the s sounds softened
+More tones|long-windedly|far past the needed length
+More tones|loosely|not tight, not exact
+More tones|loyally|standing by someone in the tone
+More tones|lucidly|clear in the mind and the mouth
+More tones|luridly|dwelling on the shock
+More tones|lyrically|almost like a poem
+More tones|magisterially|as if from a high bench
+More tones|malevolently|wishing harm
+More tones|maliciously|enjoying the harm
+More tones|maniacally|too bright, too much
+More tones|masterfully|in full command of the line
+More tones|maudlinly|sentimental and tearful
+More tones|meanly|small-hearted
+More tones|meditatively|thinking while speaking
+More tones|mellifluously|smooth and rich
+More tones|mellowly|softened, not sharp
+More tones|mendaciously|lying with skill
+More tones|mercilessly|no mercy in the delivery
+More tones|methodically|step by step
+More tones|meticulously|every detail placed
+More tones|mildly|not strongly
+More tones|mincingly|too dainty, almost mocking
+More tones|mindlessly|without thought
+More tones|mirthfully|full of amusement
+More tones|moistly|close to tears
+More tones|moodily|from a changeable dark mood
+More tones|morbidly|lingering on the grim
+More tones|mordantly|biting wit
+More tones|musingly|thinking aloud
+More tones|mutinously|on the edge of refusal
+More tones|naively|not seeing the trap
+More tones|nasally|through the nose
+More tones|nastily|mean for the pleasure of it
+More tones|naturally|as if this is simply how she talks
+More tones|naughtily|mischief without real harm
+More tones|nonsensically|the words not adding up
+More tones|obediently|doing as told, in the voice
+More tones|obliquely|not coming at it straight
+More tones|obscenely|shocking on purpose
+More tones|obscurely|hard to follow
+More tones|obsessively|circling the same point
+More tones|obsequiously|too eager to please a superior
+More tones|oddly|strangely, and she can hear it
+More tones|offensively|meant to offend
+More tones|officiously|bossy about rules that are not hers
+More tones|oracularly|as if announcing fate
+More tones|oratorically|as a speech, not a remark
+More tones|overbearingly|riding over the listener
+More tones|palely|thin and bloodless
+More tones|pantingly|between breaths
+More tones|pathetically|so weakly it asks for pity
+More tones|peaceably|wanting no quarrel
+More tones|peculiarly|in a strange personal way
+More tones|penetratingly|so it gets through
+More tones|pensively|thoughtful and a little sad
+More tones|peremptorily|not allowing discussion
+More tones|perkily|bright and bouncy
+More tones|permissively|allowing it
+More tones|persuasively|built to convince
+More tones|pertly|saucy and quick
+More tones|pessimistically|expecting the bad end
+More tones|philosophically|accepting it as how things are
+More tones|phlegmatically|calm to the point of dull
+More tones|piously|too virtuous to be comfortable
+More tones|pithily|short and exact
+More tones|placatingly|trying to soothe anger
+More tones|placidly|untroubled
+More tones|ploddingly|heavy and slow
+More tones|poetically|reaching for a figure of speech
+More tones|poisonously|meant to linger and harm
+More tones|ponderously|heavy and important-sounding
+More tones|poutingly|sulky in the mouth
+More tones|preoccupiedly|only half on the conversation
+More tones|pressingly|pushing for an answer now
+More tones|pretentiously|claiming more rank than earned
+More tones|prettily|made to sound attractive
+More tones|probingly|testing for a reaction
+More tones|prophetically|as if she can see what follows
+More tones|prosaically|plain, with the poetry removed
+More tones|protestingly|objecting as she says it
+More tones|pugnaciously|looking for the fight
+More tones|purringly|low, pleased, and smooth
+More tones|queasily|as if the words make her sick
+More tones|querulously|fretful and complaining
+More tones|rabidly|frothing with it
+More tones|radiantly|bright with happiness
+More tones|raggedly|the voice fraying
+More tones|raucously|loud and rough
+More tones|readily|without needing to be pushed
+More tones|rebukingly|a reprimand in the tone
+More tones|reflectively|looking back while speaking
+More tones|relentlessly|not letting it go
+More tones|reprovingly|telling her she is wrong
+More tones|resignedly|accepting what she does not like
+More tones|restively|impatient to move
+More tones|reverently|as if the subject is holy
+More tones|rhapsodically|carried away with praise
+More tones|rhetorically|not expecting an answer
+More tones|rhythmically|on a beat
+More tones|richly|full in the voice
+More tones|righteously|sure of her own virtue
+More tones|rigidly|no flexibility in the wording
+More tones|riotously|wild with noise and fun
+More tones|roundly|thoroughly, and out loud
+More tones|routinely|as an ordinary habit
+More tones|ruminatively|chewing the thought
+More tones|ruthlessly|without pity
+More tones|salaciously|dwelling on the sexual
+More tones|sanctimoniously|holier than the listener
+More tones|sardonically|mocking and bitter
+More tones|scoffingly|not even granting it a real argument
+More tones|scoldingly|telling someone off
+More tones|screechingly|high and harsh
+More tones|self-importantly|impressed with her own rank
+More tones|self-pityingly|sorry for herself in the voice
+More tones|self-righteously|sure she is the good one
+More tones|senselessly|no logic offered
+More tones|sensually|aware of the body in the voice
+More tones|sensuously|lingering on sensation
+More tones|sententiously|moralizing
+More tones|sentimentally|soft and nostalgic
+More tones|serenely|untroubled
+More tones|shamefacedly|ashamed and showing it
+More tones|sickly|sweet or weak in a way that feels ill
+More tones|silkily|smooth as a coax
+More tones|simperingly|a silly, affected sweetness
+More tones|skittishly|ready to bolt from the topic
+More tones|slackly|loose and careless
+More tones|slickly|too smooth to trust
+More tones|slightingly|a small insult, placed carefully
+More tones|sluggishly|slow to get the words out
+More tones|smartly|crisp and a little sharp
+More tones|sneeringly|the sneer in the sound
+More tones|snidely|a mean little aside
+More tones|sniffily|disdain through the nose
+More tones|snobbishly|looking down
+More tones|snootily|the same pride, pettier
+More tones|sonorously|deep and ringing
+More tones|soppily|sentimental and wet
+More tones|sparely|with almost nothing extra
+More tones|speciously|plausible and false
+More tones|speculatively|trying an idea, not a fact
+More tones|spitefully|to hurt, because she can
+More tones|splenetically|in a burst of bad temper
+More tones|spontaneously|not planned
+More tones|squeakily|high and thin
+More tones|stammeringly|tripping on the start of words
+More tones|starkly|bare and harsh
+More tones|staunchly|loyal and firm
+More tones|stiltedly|unnatural, as if read
+More tones|stingily|giving as little as possible
+More tones|stoically|without complaining
+More tones|stolidly|dull and unmoved
+More tones|stormily|as if a fight is weather
+More tones|strainedly|the effort showing
+More tones|strangely|so the listener notices the oddness
+More tones|stupidly|without sense
+More tones|suavely|smooth and worldly
+More tones|submissively|giving in, in the voice
+More tones|succinctly|as short as it can be
+More tones|suggestively|leaving a dirtier meaning available
+More tones|sulkily|punishing the listener by tone
+More tones|sycophantically|flattering a powerful person
+More tones|taciturnly|as someone who hates to talk
+More tones|talkatively|glad of the chance to go on
+More tones|tamely|with the fight taken out
+More tones|tediously|boring even herself
+More tones|tellingly|so a secret shows through
+More tones|tensely|the jaw in the voice
+More tones|thinly|not enough voice for the words
+More tones|thoughtlessly|without thinking who hears
+More tones|throatily|thick in the throat
+More tones|tightly|the words held hard
+More tones|tipsily|a little drunk
+More tones|torturedly|the sentence hurting her
+More tones|toughly|not asking for softness
+More tones|transparently|the truth showing through
+More tones|tritely|a worn phrase, worn delivery
+More tones|truculently|eager to quarrel
+More tones|trustingly|willing to believe the listener
+More tones|tunelessly|no music, and flat
+More tones|tunefully|almost a tune
+More tones|tyrannically|as if she owns the listener
+More tones|unabashedly|without embarrassment
+More tones|uncharitably|assuming the worst
+More tones|unctuously|oily politeness
+More tones|unemotionally|no feeling spent
+More tones|unenthusiastically|doing it without wanting to
+More tones|unfeelingly|no pity available
+More tones|unhurriedly|with time to spare
+More tones|unintelligibly|not able to be understood
+More tones|uninvitingly|not welcoming an answer
+More tones|unkindly|the kindness left out
+More tones|unnaturally|forced, not her voice
+More tones|unpleasantly|so the listener would rather not hear
+More tones|unthinkingly|before thought
+More tones|vainly|proud of herself in the saying
+More tones|vengefully|for payback
+More tones|verbosely|using too many words
+More tones|vindictively|to punish
+More tones|violently|the force in the voice
+More tones|virtuously|showing how good she is
+More tones|vitriolically|acid meant to scar
+More tones|vivaciously|lively and bright
+More tones|volubly|a rush of easy words
+More tones|waspishly|a sharp little sting
+More tones|waveringly|the decision not steady in the voice
+More tones|weepily|close to crying
+More tones|weightily|as if each word has mass
+More tones|weirdly|so it feels uncanny
+More tones|wheezingly|with a wheeze in the words
+More tones|whimperingly|small and hurt
+More tones|whiningly|a complaint that wants comfort
+More tones|whimsically|on a playful odd idea
+More tones|wholeheartedly|with all of her agreement
+More tones|willfully|knowing it is stubborn
+More tones|willingly|glad to, or at least ready
+More tones|wimpishly|weak and a little ashamed
+More tones|winningly|meant to win the listener
+More tones|witheringly|so the listener shrinks
+More tones|wondrously|full of wonder
+More tones|wordily|more words than the fact needs
+More tones|worshipfully|looking up, in the voice
+More tones|zestfully|with appetite for the saying
+Where the line goes|through her teeth|the jaw not opening for the words
+Where the line goes|under her breath|meant to be almost private
+Where the line goes|on a sigh|the sentence riding out on exhaled air
+Where the line goes|on a laugh|the words inside the laugh
+Where the line goes|with a catch|the voice snagging once
+Where the line goes|into her collar|down, into her own clothes
+Where the line goes|over her shoulder|not turning fully to say it
+Where the line goes|without looking up|the eyes staying on the work
+Where the line goes|to the floor|aimed down, not at a face
+Where the line goes|to the ceiling|aimed up, away from the person
+Where the line goes|past him|the words going by, not to, him
+Where the line goes|to no one|the room getting the sentence
+Where the line goes|to herself|a line she is the audience for
+Where the line goes|for the room|pitched so everyone can take it
+Where the line goes|for his ears only|quiet enough to exclude the rest
+Where the line goes|so the child would not hear|shaped around a small listener
+Where the line goes|around a mouthful|food still in the way
+Where the line goes|around a smile|the smile changing the consonants
+Where the line goes|around a yawn|sleep interrupting the sentence
+Where the line goes|through a yawn|the yawn winning
+Where the line goes|through tears|wet, and still talking
+Where the line goes|through laughter|hard to finish because of the laugh
+Where the line goes|through a cough|the cough breaking the line
+Where the line goes|into her cup|down into the drink
+Where the line goes|into her sleeve|muffled by cloth
+Where the line goes|behind her hand|the palm taking half the sound
+Where the line goes|from the doorway|said without coming in
+Where the line goes|from the dark|the speaker not in the light
+Where the line goes|from the stairs|called down or up, not beside him
+Where the line goes|down the hall|thrown along a corridor
+Where the line goes|across the table|the furniture between them
+Where the line goes|across the room|too far for a private tone
+Where the line goes|into the phone|the device getting the face she will not show
+Where the line goes|at the closed door|the person on the other side
+Where the line goes|with her back turned|the words doing the facing
+Where the line goes|without turning|the body staying aimed away
+Where the line goes|still facing the window|the glass getting the look, he getting the words
+Where the line goes|mid-step|said without stopping the walk
+Where the line goes|mid-laugh|the laugh not finished first
+Where the line goes|mid-bite|food and sentence sharing the mouth
+Where the line goes|between bites|a pause in eating, not in the room
+Where the line goes|between sips|the cup part of the rhythm
+Where the line goes|over the rim of the glass|the glass still at her mouth
+Where the line goes|into the steam|lost a little in heat and blur
+Where the line goes|against his shoulder|muffled by closeness
+Where the line goes|against the glass|mouth near a window
+Where the line goes|to her hands|as if they were the listener
+Where the line goes|at her shoes|shame or thought aimed down
+Where the line goes|using his title|distance put back into the name
+Where the line goes|dropping the title|the formality taken out
+Where the line goes|on the second try|the first attempt discarded
+Where the line goes|after a swallow|the throat cleared by force of habit
+Where the line goes|after a breath|air taken, then the line
+Where the line goes|on the exhale|riding air that is leaving
+Where the line goes|on the inhale|snatched in with the breath
+Where the line goes|while looking away|the eyes refusing the face
+Where the line goes|while looking straight at him|no glance spared
+Where the line goes|after too long a pause|the silence becoming part of the line
+Where the line goes|in a rush of words|too many, too fast
+Where the line goes|in pieces|broken into fragments
+Where the line goes|one word at a time|each word set down alone
+Where the line goes|all in one breath|no place to interrupt
+Where the line goes|on one note|no melody, no rise
+Where the line goes|on a rising note|the end higher, a question or a hope
+Where the line goes|on a falling note|the end dropping, finished or sad
+Where the line goes|almost singing|closer to a tune than to talk
+Where the line goes|almost crying|the sob not quite starting
+Where the line goes|almost laughing|the laugh held at the edge
+Where the line goes|not quite a whisper|a little more air than a whisper
+Where the line goes|not quite a shout|loud, and just under a shout
+Where the line goes|louder than she meant|the volume escaping her
+Where the line goes|quieter than the room|the room winning
+Where the line goes|for the record|so it can be quoted later
+Where the line goes|off the record|not for repeating
+Where the line goes|as if reciting|from memory, not from the moment
+Where the line goes|as if reading|the eyes on a line that may not be there
+Where the line goes|as if translating|a pause while the words change shape
+Where the line goes|as if the words hurt|pain in the saying
+Where the line goes|as if rehearsed|the bumps already sanded off
+Where the line goes|as if surprised by herself|the sentence new to her too
+Where the line goes|as if to a child|simple, and a little slow
+Where the line goes|as if to a jury|for judgment, not for chat
+Where the line goes|as if to a clerk|facts only
+Where the line goes|as if it were nothing|the size of it denied
+Where the line goes|as if it were a joke|the seriousness declined
+Where the line goes|as if it were a threat|the smile not required
+Where the line goes|as if asking permission|the statement bent into a request
+Where the line goes|as if giving an order|no request left in it
+Where the line goes|as if she had said it before|worn smooth by repetition
+Where the line goes|as if for the first time|the words still strange
+Where the line goes|with the joke removed|the same line, now serious
+Where the line goes|with no apology in it|nothing softened
+Where the line goes|leaving the end off|the last words not spoken
+Where the line goes|not finishing|stopping before the point
+Where the line goes|finishing for him|taking the last words out of his mouth
+Where the line goes|repeating it|the same line again
+Where the line goes|repeating it slower|the second time built to be understood
+Where the line goes|saying the name twice|the name doing extra work
+Where the line goes|spelling it|so there is no mistaking the word
+Where the line goes|measuring the words|choosing them in the open
+Where the line goes|starting over|abandoning the first shape of the sentence
+Where the line goes|correcting herself|fixing a word before anyone else does
+Where the line goes|taking it back|unsaying it, too late or not
+Where the line goes|letting it stand|refusing to soften what she said
+Where the line goes|like a confession|the secret costing her
+Where the line goes|like a verdict|the decision final in the sound
+Where the line goes|like a dare|waiting to see if he will answer
+Where the line goes|like a plea|asking, even if the grammar is not
+Where the line goes|like a toast|raised, public, a little formal
+Where the line goes|like a eulogy|already mourning
+Where the line goes|like a list|item, item, item
+Where the line goes|like a prayer|small, repeated, hoping
+Where the line goes|like a curse|meant to stick
+Where the line goes|like a lullaby|low, even, meant to settle
+Where the line goes|like practiced bad news|the kindness rehearsed
+Where the line goes|like news she does not trust|the good part not landing
+Where the line goes|with gravel in it|rough at the bottom of the voice
+Where the line goes|with honey in it|sweet, maybe too sweet
+Where the line goes|with rust in it|old and scraping
+Where the line goes|with sleep in it|not fully awake
+Where the line goes|with drink in it|alcohol on the edges
+Where the line goes|with dust in it|dry from a long silence
+Where the line goes|with the cold in it|the weather still in the mouth
+Where the line goes|thin as paper|little voice behind it
+Where the line goes|thick in the throat|hard to get past the feeling
+Where the line goes|cracked down the middle|the voice splitting
+Where the line goes|schoolroom-clear|pronounced for a class
+Where the line goes|street-rough|the polish left outside
+Where the line goes|chapel-quiet|sized for a sacred room
+Where the line goes|kitchen-loud|pitched for a busy house
